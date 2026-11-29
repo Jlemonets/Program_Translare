@@ -25,6 +25,12 @@ Proiectul a urmărit construirea și evaluarea unui sistem de traducere automat�
 | Săptămâna 3 (20 pași) | 44,93 | 66,53 | 38,90 |
 | Săptămâna 4 (300 pași) | 31,53 | 54,65 | 50,61 |
 
+### RO→EN (500 segmente de test)
+
+| Model | BLEU | chrF | TER |
+|---|---:|---:|---:|
+| Baseline MarianMT `opus-mt-ROMANCE-en` | **60,29** | **73,07** | **28,15** |
+
 ### Comparație cu traducerea online (Stave I, 156 grupuri)
 
 | Model | BLEU | chrF | TER |
@@ -70,7 +76,8 @@ py scripts\verify_project.py
 
 ## 8. Fișiere principale
 
-- `baseline/`, `training/`, `training/week4/` — modele și metrici.
+- `baseline/`, `baseline_ro_en/`, `training/`, `training/week4/` — modele și metrici.
+- `docs/RO_EN.md`, `docs/GITHUB.md` — varianta RO→EN și publicarea.
 - `story/a_christmas_carol_*`, `story/alice/*` — traduceri literare.
 - `story/comparison_stave1_*` — comparația cu traducerea online.
 - `results/model_comparison.*`, `results/error_analysis.md`, `results/inference_benchmark.*`.

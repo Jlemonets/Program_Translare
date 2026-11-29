@@ -65,6 +65,15 @@ Baseline-ul rămâne cea mai bună variantă. Fine-tuning-ul pe corpusul demo a 
 └── tests/                    # verificări de structură
 ```
 
+## Clonare
+
+```bash
+git clone https://github.com/<utilizator>/<repo>.git
+cd <repo>
+```
+
+Publicarea repository-ului este descrisă în `docs/GITHUB.md`.
+
 ## Pornire rapidă
 
 ```bash

@@ -61,6 +61,14 @@ py scripts\verify_project.py
 
 Documentația completă este în `../INSTRUCTIUNI.md`.
 
+## Varianta RO→EN
+
+- corpus inversat: `data/ro_en/` (4.000/500/500);
+- model: `Helsinki-NLP/opus-mt-ROMANCE-en`;
+- rezultate pe 500 segmente: **BLEU 60,29 / chrF 73,07 / TER 28,15**;
+- fișiere: `baseline_ro_en/translations.tsv`, `baseline_ro_en/metrics.json`;
+- demo: `py scripts\translate_cli.py --text "Vremea este frumoasă azi." --direction ro-en`.
+
 ## Structura folderului
 
 ```
