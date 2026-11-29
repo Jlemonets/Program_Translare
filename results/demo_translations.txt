@@ -1,0 +1,19 @@
+Demo traducere EN -> RO
+Model: training/model (fine-tuning scurt)
+Data: 2026-11-03 13:47:32
+======================================================================
+EN: The weather is nice today.
+RO: Vremea e frumoasă azi.
+----------------------------------------------------------------------
+EN: I want to learn Romanian.
+RO: Vreau sa invat romana.
+----------------------------------------------------------------------
+EN: This is a short test.
+RO: Acesta este un test scurt.
+----------------------------------------------------------------------
+EN: The students are working on a translation project.
+RO: Elevii lucrează la un proiect de traducere.
+----------------------------------------------------------------------
+EN: The model was trained on a small parallel corpus.
+RO: Modelul a fost antrenat pe un corp mic paralel.
+----------------------------------------------------------------------

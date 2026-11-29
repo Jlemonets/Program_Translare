@@ -1,0 +1,20 @@
+{
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "source": "Project Gutenberg eBook #11",
+  "source_url": "https://www.gutenberg.org/ebooks/11",
+  "license": "Public domain in the United States; Project Gutenberg License",
+  "direction": "en-ro",
+  "model": "Helsinki-NLP/opus-mt-en-ro",
+  "segments": 1302,
+  "chapters": 12,
+  "seconds": 672.1,
+  "created": "2026-11-12 12:44:35",
+  "decode": {
+    "batch_size": 16,
+    "max_length": 160,
+    "num_beams": 2
+  },
+  "limit": null,
+  "post_edited": "titluri de capitole și 2 segmente goale"
+}

@@ -1,0 +1,42 @@
+{
+  "fast": {
+    "batch": 32,
+    "beams": 1,
+    "max_length": 128,
+    "seconds": 4.1,
+    "segments_per_second": 24.2,
+    "bleu": 48.3,
+    "chrf": 69.75,
+    "ter": 34.97
+  },
+  "balanced": {
+    "batch": 16,
+    "beams": 2,
+    "max_length": 128,
+    "seconds": 7.9,
+    "segments_per_second": 12.6,
+    "bleu": 49.95,
+    "chrf": 69.97,
+    "ter": 34.31
+  },
+  "quality": {
+    "batch": 16,
+    "beams": 4,
+    "max_length": 128,
+    "seconds": 11.3,
+    "segments_per_second": 8.8,
+    "bleu": 48.78,
+    "chrf": 69.36,
+    "ter": 35.95
+  },
+  "quality160": {
+    "batch": 16,
+    "beams": 4,
+    "max_length": 160,
+    "seconds": 11.5,
+    "segments_per_second": 8.7,
+    "bleu": 48.78,
+    "chrf": 69.36,
+    "ter": 35.95
+  }
+}

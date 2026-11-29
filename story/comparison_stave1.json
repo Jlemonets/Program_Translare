@@ -1,0 +1,12 @@
+{
+  "book": "A Christmas Carol",
+  "stave": "I",
+  "reference": "LaTimp.net online Romanian translation",
+  "reference_url": "https://www.latimp.net/un-colind-de-craciun-de-charles-dickens-carte-de-citit-online-si-download-pdf/",
+  "program_model": "Helsinki-NLP/opus-mt-en-ro (baseline)",
+  "paragraphs": 173,
+  "bleu": 2.33,
+  "chrf": 19.4,
+  "ter": 131.3,
+  "created": "2026-11-12 11:40:07"
+}

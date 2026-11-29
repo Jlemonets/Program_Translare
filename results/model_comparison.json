@@ -1,0 +1,30 @@
+{
+  "test_segments": 500,
+  "best_model": "baseline",
+  "models": {
+    "baseline": {
+      "model": "Helsinki-NLP/opus-mt-en-ro",
+      "segments": 500,
+      "bleu": 46.08,
+      "chrf": 67.21,
+      "ter": 38.12,
+      "seconds": null
+    },
+    "week3": {
+      "model": "D:\\Desktop\\Practica\\Saptamana1-3\\training\\model",
+      "segments": 500,
+      "bleu": 44.93,
+      "chrf": 66.53,
+      "ter": 38.9,
+      "seconds": 68.0
+    },
+    "week4": {
+      "model": "D:\\Desktop\\Practica\\Saptamana1-3\\training\\week4\\model",
+      "segments": 500,
+      "bleu": 31.53,
+      "chrf": 54.65,
+      "ter": 50.61,
+      "seconds": null
+    }
+  }
+}

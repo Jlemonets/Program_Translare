@@ -1,0 +1,8 @@
+{
+  "direction": "ro-en",
+  "model": "Helsinki-NLP/opus-mt-ROMANCE-en",
+  "batch_size": 16,
+  "num_beams": 4,
+  "max_length": 128,
+  "description": "Configurație pentru baseline RO→EN."
+}

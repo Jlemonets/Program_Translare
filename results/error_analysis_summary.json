@@ -1,0 +1,147 @@
+{
+  "counts": {
+    "reformulare/lexical": 494,
+    "omisiune": 2,
+    "adăugire": 2,
+    "termen netradus": 2
+  },
+  "worst": [
+    {
+      "id": "tatoeba-6574624-689811",
+      "en": "Hush!",
+      "reference_ro": "Șșt!",
+      "hypothesis_ro": "Taci!",
+      "chrf": 5.95,
+      "ter": 100.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-10792375-10792374",
+      "en": "This was routine.",
+      "reference_ro": "Era ceva obișnuit.",
+      "hypothesis_ro": "Acest lucru a fost de rutină.",
+      "chrf": 10.47,
+      "ter": 200.0,
+      "category": "adăugire"
+    },
+    {
+      "id": "tatoeba-12890925-1021038",
+      "en": "Good job!",
+      "reference_ro": "Bine lucrat!",
+      "hypothesis_ro": "Bună treabă!",
+      "chrf": 12.12,
+      "ter": 100.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-10120031-1767291",
+      "en": "You can't blame her.",
+      "reference_ro": "Nu poți să dai vina pe ea.",
+      "hypothesis_ro": "N-o poţi învinovăţi.",
+      "chrf": 12.14,
+      "ter": 100.0,
+      "category": "omisiune"
+    },
+    {
+      "id": "tatoeba-11164246-2111812",
+      "en": "How touching!",
+      "reference_ro": "Ce înduioșător!",
+      "hypothesis_ro": "Ce emoţionant!",
+      "chrf": 12.27,
+      "ter": 50.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-4694444-2203139",
+      "en": "You're old.",
+      "reference_ro": "Ești în vârstă.",
+      "hypothesis_ro": "Eşti bătrân.",
+      "chrf": 13.34,
+      "ter": 100.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-5164127-396746",
+      "en": "The students are back.",
+      "reference_ro": "Studenții revin.",
+      "hypothesis_ro": "Elevii s-au întors.",
+      "chrf": 14.46,
+      "ter": 150.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-11983192-2236916",
+      "en": "Tom is watching.",
+      "reference_ro": "Tom veghează.",
+      "hypothesis_ro": "Tom se uită.",
+      "chrf": 15.07,
+      "ter": 100.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-5144504-20086",
+      "en": "All that glitters is not gold.",
+      "reference_ro": "Nu tot ceea ce strălucește este aur.",
+      "hypothesis_ro": "Toate sclipiciurile alea nu sunt aur.",
+      "chrf": 16.17,
+      "ter": 85.71,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-9332466-9332457",
+      "en": "Face forward.",
+      "reference_ro": "Fața înainte.",
+      "hypothesis_ro": "Faţa în faţă.",
+      "chrf": 16.22,
+      "ter": 150.0,
+      "category": "reformulare/lexical"
+    }
+  ],
+  "best": [
+    {
+      "id": "tatoeba-6828910-1467214",
+      "en": "We can't trust what she says.",
+      "reference_ro": "Nu putem avea încredere în ceea ce spune ea.",
+      "hypothesis_ro": "Nu putem avea încredere în ceea ce spune ea.",
+      "chrf": 100.0,
+      "ter": 0.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-13668780-13075380",
+      "en": "Translate.",
+      "reference_ro": "Tradu.",
+      "hypothesis_ro": "Tradu.",
+      "chrf": 100.0,
+      "ter": 0.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-10120026-4792117",
+      "en": "I've finalized my work.",
+      "reference_ro": "Mi-am finalizat munca.",
+      "hypothesis_ro": "Mi-am finalizat munca.",
+      "chrf": 100.0,
+      "ter": 0.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-5082532-5078299",
+      "en": "Tom was a terrible teacher.",
+      "reference_ro": "Tom a fost un profesor groaznic.",
+      "hypothesis_ro": "Tom a fost un profesor groaznic.",
+      "chrf": 100.0,
+      "ter": 0.0,
+      "category": "reformulare/lexical"
+    },
+    {
+      "id": "tatoeba-2708226-6357679",
+      "en": "What'll you do now?",
+      "reference_ro": "Ce vei face acum?",
+      "hypothesis_ro": "Ce vei face acum?",
+      "chrf": 100.0,
+      "ter": 0.0,
+      "category": "reformulare/lexical"
+    }
+  ]
+}

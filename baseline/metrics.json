@@ -1,0 +1,43 @@
+{
+  "model": "Helsinki-NLP/opus-mt-en-ro",
+  "direction": "en-ro",
+  "test_segments": 500,
+  "bleu": 46.08,
+  "bleu_signature": "BLEU = 46.08 73.5/53.0/40.8/32.7 (BP = 0.965 ratio = 0.966 hyp_len = 3619 ref_len = 3747)",
+  "chrf": 67.21,
+  "chrf_signature": "chrF2 = 67.21",
+  "decode": {
+    "num_beams": 4,
+    "max_length": 128,
+    "batch_size": 16
+  },
+  "seconds": 74.0,
+  "examples": [
+    {
+      "en": "We can't trust what she says.",
+      "reference_ro": "Nu putem avea încredere în ceea ce spune ea.",
+      "hypothesis_ro": "Nu putem avea încredere în ceea ce spune ea."
+    },
+    {
+      "en": "I really want to eat Chinese food tonight.",
+      "reference_ro": "Chiar vreau să mănânc mâncare chinezească în seara aceasta.",
+      "hypothesis_ro": "Chiar vreau să mănânc mâncare chinezească în seara asta."
+    },
+    {
+      "en": "I couldn't stand the heat.",
+      "reference_ro": "Nu puteam suporta căldura.",
+      "hypothesis_ro": "N-am putut suporta căldura."
+    },
+    {
+      "en": "Love is wonderful!",
+      "reference_ro": "Iubirea este minunată!",
+      "hypothesis_ro": "Dragostea e minunată!"
+    },
+    {
+      "en": "This isn't tasteless.",
+      "reference_ro": "Acesta nu este insipid.",
+      "hypothesis_ro": "Acest lucru nu este lipsit de gust."
+    }
+  ],
+  "ter": 38.12
+}

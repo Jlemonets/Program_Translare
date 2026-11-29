@@ -1,0 +1,7 @@
+{
+  "segments": 100,
+  "baseline_bleu": 48.78,
+  "baseline_chrf": 69.36,
+  "finetuned_bleu": 45.64,
+  "finetuned_chrf": 67.94
+}

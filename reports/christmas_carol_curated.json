@@ -1,0 +1,46 @@
+{
+  "good": [
+    {
+      "id": "g029",
+      "verdict": "Bun",
+      "comment": "Traducerea este practic identică cu versiunea online. Sensul, tonul și structura sunt păstrate."
+    },
+    {
+      "id": "g018",
+      "verdict": "Bun",
+      "comment": "Replica sună natural în română și păstrează sensul. Diferă doar punctuția și ordinea cuvintelor de atribuire."
+    }
+  ],
+  "problems": [
+    {
+      "id": "g001",
+      "verdict": "Problemă",
+      "comment": "Apar două probleme: genul gramatical este greșit („Marley era moartă” în loc de „Marley murise”) și idiomul „dead as a door-nail” este tradus literal („mort ca o unghie de ușă” în loc de „mort ca un cui de ușă”)."
+    },
+    {
+      "id": "g108",
+      "verdict": "Problemă",
+      "comment": "Cuvântul „notwithstanding” este interpretat greșit: „nu în picioare” nu are legătură cu sensul original. Traducerea online redă corect „cu toate acestea”."
+    },
+    {
+      "id": "g112",
+      "verdict": "Problemă",
+      "comment": "„Mercy!” rămâne netradus, iar „Dreadful apparition” este atenuat. Se pierde intensitatea și registrul literar al replicii."
+    },
+    {
+      "id": "g065",
+      "verdict": "Problemă",
+      "comment": "„Clerk” este tradus „funcționar” în loc de „copist”, iar „smiled faintly” devine „a zâmbit slab” — corect ca sens, dar mai puțin natural și fără nuanța „sfios” din versiunea online."
+    },
+    {
+      "id": "g059",
+      "verdict": "Problemă",
+      "comment": "Colindul pierde ritmul și forma: „merry gentleman” devine „domn vesel”, iar formula „May nothing you dismay!” este parafrazată. Sensul rămâne, dar efectul de cântec dispare."
+    },
+    {
+      "id": "g089",
+      "verdict": "Acceptabil",
+      "comment": "„How now!” rămâne în engleză, deși restul propoziției este tradus bine. Este o scăpare locală, nu o problemă de sens pe tot fragmentul."
+    }
+  ]
+}

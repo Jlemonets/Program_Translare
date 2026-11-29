@@ -1,0 +1,8 @@
+{
+  "direction": "en-ro",
+  "model": "Helsinki-NLP/opus-mt-en-ro",
+  "batch_size": 16,
+  "num_beams": 2,
+  "max_length": 160,
+  "description": "Configurație recomandată pentru demo EN→RO (balanced)."
+}

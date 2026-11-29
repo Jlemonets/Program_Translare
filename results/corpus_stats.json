@@ -1,0 +1,27 @@
+{
+  "source": "Tatoeba RO-EN links (CC-BY 2.0 FR)",
+  "seed": 42,
+  "max_pairs": 5000,
+  "pairs_total": 5000,
+  "splits": {
+    "train": 4000,
+    "val": 500,
+    "test": 500
+  },
+  "avg_chars": {
+    "ro": 34.25,
+    "en": 33.06
+  },
+  "avg_words": {
+    "ro": 6.31,
+    "en": 6.4
+  },
+  "filters": {
+    "max_chars_per_side": 300,
+    "word_ratio_range": [
+      0.35,
+      2.8
+    ],
+    "deduplicate_by_ro": true
+  }
+}

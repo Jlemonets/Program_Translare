@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Modele mari (se descarcă/regenerază)
+training/model/
+training/week4/model/
+training/*/checkpoint/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Date brute și arhive
+data/raw/*.bz2
+data/raw/*.tsv
+data/processed/tokenizer_train.txt
+
+# Referință online protejată și PDF-uri
+story/latimp.html
+story/comparison_stave1_*.tsv
+story/*.pdf
+
+# Documente binare
+*.docx
+*.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Referință online completă (nu se publică)
+story/comparison_stave1.tsv

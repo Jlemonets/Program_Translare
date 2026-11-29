@@ -1,0 +1,501 @@
+id	en	reference_ro	hypothesis_ro	chrf	ter	category
+tatoeba-6828910-1467214	We can't trust what she says.	Nu putem avea încredere în ceea ce spune ea.	Nu putem avea încredere în ceea ce spune ea.	100.0	0.0	reformulare/lexical
+tatoeba-11094052-3619915	I really want to eat Chinese food tonight.	Chiar vreau să mănânc mâncare chinezească în seara aceasta.	Chiar vreau să mănânc mâncare chinezească în seara asta.	91.39	11.11	reformulare/lexical
+tatoeba-7995845-2308279	I couldn't stand the heat.	Nu puteam suporta căldura.	N-am putut suporta căldura.	68.18	50.0	reformulare/lexical
+tatoeba-8764748-3038820	Love is wonderful!	Iubirea este minunată!	Dragostea e minunată!	52.42	66.67	reformulare/lexical
+tatoeba-2634890-2634257	This isn't tasteless.	Acesta nu este insipid.	Acest lucru nu este lipsit de gust.	35.94	125.0	reformulare/lexical
+tatoeba-9858035-7988969	Why do you treat Tom like that?	De ce îl tratezi pe Tom așa?	De ce te porţi aşa cu Tom?	19.88	71.43	reformulare/lexical
+tatoeba-8180953-2648631	We need you back.	Avem nevoie să te întorci.	Avem nevoie de tine înapoi.	46.04	60.0	reformulare/lexical
+tatoeba-13603947-5182076	Let's go out and have a good time with our friends.	Haideți să ieșim și să ne distrăm cu prietenii noștri.	Hai să ne distrăm cu prietenii noştri.	62.35	50.0	reformulare/lexical
+tatoeba-12482670-3420037	Tom said he would go to Boston.	Tom a spus că ar merge la Boston.	Tom a spus că va merge la Boston.	80.86	12.5	reformulare/lexical
+tatoeba-5197173-4928172	The best way to solve a problem is sometimes the simplest.	Cel mai bună metodă de a rezolva o problemă este uneori cea mai simplă.	Cel mai bun mod de a rezolva o problemă este uneori cel mai simplu.	75.28	28.57	reformulare/lexical
+tatoeba-13668780-13075380	Translate.	Tradu.	Tradu.	100.0	0.0	reformulare/lexical
+tatoeba-10120026-4792117	I've finalized my work.	Mi-am finalizat munca.	Mi-am finalizat munca.	100.0	0.0	reformulare/lexical
+tatoeba-12332951-11165960	Ziri bit Rima's hand.	Ziri a mușcat mâna lui Rima.	Ziri a muşcat mâna lui Rima.	82.1	16.67	reformulare/lexical
+tatoeba-13859035-13859022	My sister is writing an essay about German history.	Sora mea scrie un eseu despre istoria germană.	Sora mea scrie un eseu despre istoria Germaniei.	84.18	12.5	reformulare/lexical
+tatoeba-4988248-11518920	Damned if I know!	Să mor eu dacă știu!	Să fiu al naibii dacă ştiu!	24.6	80.0	reformulare/lexical
+tatoeba-10177147-4666509	Are you ready to compete?	Ești gata să concurezi?	Eşti gata să concurezi?	89.29	25.0	reformulare/lexical
+tatoeba-1064248-1040688	Tom almost never gets scared.	Tom nu se sperie aproape niciodată.	Tom aproape niciodată nu se sperie.	79.85	66.67	reformulare/lexical
+tatoeba-5082532-5078299	Tom was a terrible teacher.	Tom a fost un profesor groaznic.	Tom a fost un profesor groaznic.	100.0	0.0	reformulare/lexical
+tatoeba-5196789-887275	She lives with him in a small apartment.	Ea locuiește cu el într-un mic apartament.	Locuieşte cu el într-un apartament mic.	64.63	57.14	reformulare/lexical
+tatoeba-12332970-12089999	Tom already knows about us.	Tom știe deja despre noi.	Tom ştie deja despre noi.	83.12	20.0	reformulare/lexical
+tatoeba-2708226-6357679	What'll you do now?	Ce vei face acum?	Ce vei face acum?	100.0	0.0	reformulare/lexical
+tatoeba-11080784-2476396	I think we need to call 911.	Cred că trebuie să sunăm la 112.	Cred că trebuie să sunăm la 911.	85.48	14.29	reformulare/lexical
+tatoeba-9961557-243349	It will rain tonight.	Va plouă la noapte.	Va ploua în seara asta.	29.72	100.0	reformulare/lexical
+tatoeba-8571543-3408783	Get away from there.	Fugi de acolo.	Pleacă de acolo.	54.17	33.33	reformulare/lexical
+tatoeba-13656056-13656080	The warmth of a hug brings comfort and security.	Căldura unei îmbrățișări aduce alinare și siguranță.	Căldura unei îmbrăţişări aduce confort şi siguranţă.	58.13	57.14	reformulare/lexical
+tatoeba-11915489-6579457	Tom goes to the market.	Tom merge la piață.	Tom merge la piaţă.	80.61	25.0	reformulare/lexical
+tatoeba-9400559-6657718	I advised Tom to take a break.	L-am sfătuit pe Tom să ia o pauză.	L-am sfătuit pe Tom să ia o pauză.	100.0	0.0	reformulare/lexical
+tatoeba-10535255-6997578	Tom was in seventh heaven.	Tom era în al șaptelea cer.	Tom era în al şaptelea cer.	81.13	16.67	reformulare/lexical
+tatoeba-14007938-14007936	Your password must stay secret! Don't disclose it to anyone!	Parola dumneavoastră trebuie să rămână secretă! Nu o divulgați nimănui!	Parola ta trebuie să rămână secretă!	45.47	50.0	reformulare/lexical
+tatoeba-13865840-13865823	She has worked the whole day and now she is knacked.	Ea a lucrat toată ziua și acum este terminată.	A muncit toată ziua şi acum e talentată.	41.53	55.56	reformulare/lexical
+tatoeba-8423765-6713283	Are you an engineer?	Sunteți inginer?	Eşti inginer?	54.82	50.0	reformulare/lexical
+tatoeba-4209079-4538732	Do you know when they'll arrive?	Știi când vor sosi?	Ştii când vor ajunge?	54.26	50.0	reformulare/lexical
+tatoeba-6065794-4666209	That doesn't belong to me.	Asta nu-mi aparține.	Asta nu-mi aparţine.	77.18	33.33	reformulare/lexical
+tatoeba-408045-408046	Let's see who wins!	Să vedem care pe care!	Să vedem cine câştigă!	37.96	60.0	reformulare/lexical
+tatoeba-13957282-13957279	If Joseph were a billionaire, he would travel around the world.	Dacă Iosif ar fi miliardar, ar face turul lumii.	Dacă Iosif ar fi miliardar, ar călători în jurul lumii.	78.09	33.33	reformulare/lexical
+tatoeba-1185078-44748	The new law was enforced on the people of the island.	Noua lege a fost impusă oamenilor de pe insulă.	Noua lege a fost aplicată oamenilor de pe insulă.	79.18	11.11	reformulare/lexical
+tatoeba-1136408-267171	Call on me if you need my assistance.	Chemați-mă dacă aveți nevoie de ajutorul meu.	Sună-mă dacă ai nevoie de ajutorul meu.	67.68	28.57	reformulare/lexical
+tatoeba-6017156-66762	Happy Easter!	Paște fericit!	Paşte fericit!	74.59	50.0	reformulare/lexical
+tatoeba-5093365-807638	Today, most people in the world condemn slavery.	Astăzi, cei mai multți oameni din lume condamnă sclavia.	Astăzi, majoritatea oamenilor din lume condamnă sclavia.	64.18	44.44	reformulare/lexical
+tatoeba-14082146-3303788	Is she still single?	Ea încă-i singură?	E încă singură?	54.32	66.67	reformulare/lexical
+tatoeba-8421660-8380039	Keep playing.	Continuă să joci.	Continuă să cânţi.	62.75	33.33	reformulare/lexical
+tatoeba-1143117-50817	And the tree was often alone.	Și pomul era deseori singur.	Iar copacul era adesea singur.	43.17	60.0	reformulare/lexical
+tatoeba-13974379-13974378	What is the relation between the Old Testament and the New Testament?	Care este legătura dintre Vechiul Testament și Noul Testament?	Care este relația dintre Vechiul Testament și Noul Testament?	82.99	11.11	reformulare/lexical
+tatoeba-408068-408069	What can I do?	Ce să fac?!	Ce pot să fac?	52.91	66.67	reformulare/lexical
+tatoeba-8948238-6935618	"I don't understand you. ""I don't understand myself."""	„Nu te înțeleg.” „Nu mă înțeleg pe mine însumi.”	"Nu te înţeleg. ""Nu mă înţeleg."""	31.77	77.78	reformulare/lexical
+tatoeba-10616455-3865027	A thousand years makes a millennium.	A mie de ani înseamnă un mileniu.	O mie de ani fac un mileniu.	55.19	28.57	reformulare/lexical
+tatoeba-13974266-13974261	Because of the war, many people seek asylum.	Din cauza războiului, mulți oameni cer azil.	Din cauza războiului, mulţi oameni cer azil.	89.89	14.29	reformulare/lexical
+tatoeba-5868948-269779	Kindness is a virtue.	Politețea este o virtute.	Bunătatea e o virtute.	45.61	50.0	reformulare/lexical
+tatoeba-6828470-6715482	Sami decorated the place in his distinctive style.	Sami a decorat locul în stilul său distinctiv.	Sami a decorat locul în stilul său distinctiv.	100.0	0.0	reformulare/lexical
+tatoeba-11080783-20488	You must take advantage of the opportunity.	Trebuie să profiți de oportunitate.	Trebuie să profiţi de ocazie.	50.51	40.0	reformulare/lexical
+tatoeba-13668787-13667517	Eat something!	Mănâncă ceva!	Mănâncă ceva!	100.0	0.0	reformulare/lexical
+tatoeba-1153155-300798	He was brought up by her grandmother.	A fost crescut de bunica ei.	A fost crescut de bunica ei.	100.0	0.0	reformulare/lexical
+tatoeba-10795907-10795903	My father used to say that nothing lasts forever.	Taica meu obișnuia să spună că nimic nu durează o veșnicie.	Tatăl meu obişnuia să spună că nimic nu durează pentru totdeauna.	61.51	36.36	reformulare/lexical
+tatoeba-2706005-2312415	Where is the restaurant?	Unde este restaurantul?	Unde e restaurantul?	76.27	33.33	reformulare/lexical
+tatoeba-12293851-7380315	Mary is responsible, isn't she?	Mary este responsabilă, nu-i așa?	Mary e responsabilă, nu-i aşa?	74.0	40.0	reformulare/lexical
+tatoeba-8741705-8070605	Paulo speaks Portuguese, Spanish, French, German and some Russian.	Paulo vorbește portugheză, spaniolă, franceză, germană și puțină rusă.	Paulo vorbeste portugheza, spaniola, franceza, germana si rusa.	55.86	88.89	reformulare/lexical
+tatoeba-7058651-3823036	I'm bored with my life.	Sunt plictisit cu viața mea.	M-am plictisit de viaţa mea.	45.14	60.0	reformulare/lexical
+tatoeba-13668812-1849392	Be careful.	Ai grijă.	Ai grijă.	100.0	0.0	reformulare/lexical
+tatoeba-9818272-6032120	Tell me and I forget, teach me and I may remember, involve me and I learn.	Povestește-mi și am să uit, învață-mă și poate o să-mi amintesc, implică-mă și o să învăț.	Spune-mi şi uit, învaţă-mă şi poate îmi amintesc, implică-mă şi învăţ.	47.15	75.0	reformulare/lexical
+tatoeba-3282935-288656	He failed to catch the 8:30 train.	A pierdut trenul de 8:30.	Nu a reuşit să prindă trenul de 8:30.	56.51	80.0	reformulare/lexical
+tatoeba-3096602-3095214	Were you tired?	Ai fost obosit?	Ai fost obosit?	100.0	0.0	reformulare/lexical
+tatoeba-12337132-8335161	His brother is not here today.	Fratele său nu este aici astăzi.	Fratele lui nu e aici azi.	41.4	50.0	reformulare/lexical
+tatoeba-10737599-8384060	All you have to do is place the purchases in the bag.	Tot ce trebuie să faci este să pui cumpărăturile în pungă.	Tot ce trebuie să faci este să pui cumpărăturile în geantă.	88.5	9.09	reformulare/lexical
+tatoeba-487282-254592	I stressed the point.	Am accentuat ideea.	Am subliniat ideea.	42.01	33.33	reformulare/lexical
+tatoeba-7468956-7407824	They have no children of their own.	Ei nu au copii.	Nu au copii.	70.38	25.0	reformulare/lexical
+tatoeba-10020612-6967186	Tom isn't as active as his brother.	Tom nu este la fel de activ ca fratele său.	Tom nu este la fel de activ ca fratele său.	100.0	0.0	reformulare/lexical
+tatoeba-12037368-12037367	The musicians are tired.	Muzicienii sunt obosiți.	Muzicienii sunt obosiţi.	86.8	33.33	reformulare/lexical
+tatoeba-13676069-12366937	Her kid bit me.	Copilul ei m-a mușcat.	Puştiul ei m-a muşcat.	48.9	50.0	reformulare/lexical
+tatoeba-5474983-4500499	Tom is well known.	Tom este bine cunoscut.	Tom este bine cunoscut.	100.0	0.0	reformulare/lexical
+tatoeba-9636202-7213311	Thank you for lunch!	Mulțumesc pentru prânz!	Mulţumesc pentru prânz!	83.12	33.33	reformulare/lexical
+tatoeba-10766890-5123840	It's time to get your life together.	Este timpul să-ți pui viața în ordine.	E timpul să-ţi aduni viaţa.	32.75	85.71	reformulare/lexical
+tatoeba-4831815-2675065	I need to go into town.	Trebuie să mă duc în oraș.	Trebuie să merg în oraş.	54.16	50.0	reformulare/lexical
+tatoeba-10102933-2395936	Ask Tom if you don't believe me.	Întreabă-l pe Tom dacă nu mă crezi.	Întreabă-l pe Tom dacă nu mă crezi.	100.0	0.0	reformulare/lexical
+tatoeba-13668642-13667810	The monkey drank water after eating a banana.	Maimuța a băut apă după ce a mâncat o banană.	Maimuţa a băut apă după ce a mâncat o banană.	89.26	10.0	reformulare/lexical
+tatoeba-7992919-1317076	How did the traffic accident happen?	Cum s-a produs accidentul de circulație?	Cum s-a întâmplat accidentul?	37.85	66.67	reformulare/lexical
+tatoeba-13731464-13731459	My grandpa wrote articles for a magazine.	Bunicul meu a scris articole pentru o revistă.	Bunicul meu a scris articole pentru o revistă.	100.0	0.0	reformulare/lexical
+tatoeba-10746150-9524598	More people than expected were at the concert.	La concert au fost mai mulți oameni decât se așteptau.	Mai mulţi oameni decât se aşteptau erau la concert.	57.94	80.0	reformulare/lexical
+tatoeba-12335875-11268576	I made a new friend today.	Mi-am făcut un nou prieten azi.	Mi-am făcut un nou prieten astăzi.	88.85	16.67	reformulare/lexical
+tatoeba-10102925-2252598	The two laughed.	Cei doi au râs.	Cei doi au râs.	100.0	0.0	reformulare/lexical
+tatoeba-9059771-890435	In other words, you're stupid.	Cu alte cuvinte, ești proastă.	Cu alte cuvinte, eşti prost.	66.82	40.0	reformulare/lexical
+tatoeba-10795900-10795897	How many times have I asked you to clean your room?!	De câte ori te-am rugat să-ți faci curat în cameră?!	De câte ori te-am rugat să-ţi faci curat în cameră?!	91.16	10.0	reformulare/lexical
+tatoeba-11509071-3620122	I'm going to kiss you.	O să te sărut.	O să te sărut.	100.0	0.0	reformulare/lexical
+tatoeba-9063021-6529217	Tom doesn't have any concrete plans.	Tom nu are planuri concrete.	Tom nu are planuri concrete.	100.0	0.0	reformulare/lexical
+tatoeba-8640299-320916	The mother took her child in her arms.	Mama și-a luat copilul în brațe.	Mama şi-a luat copilul în braţe.	75.48	33.33	reformulare/lexical
+tatoeba-1984578-21871	Foreign products arrived on the market in large quantities.	Produse străine au ajuns pe piață în cantități mari.	Produsele străine au sosit pe piață în cantități mari.	77.2	22.22	reformulare/lexical
+tatoeba-5324599-1160551	I worked a lot this week.	Am muncit mult săptămâna asta.	Am muncit mult săptămâna asta.	100.0	0.0	reformulare/lexical
+tatoeba-7812011-6272866	Tom asked Mary where she worked.	Tom a întrebat-o pe Mary unde lucra.	Tom a întrebat-o pe Mary unde lucrează.	91.8	14.29	reformulare/lexical
+tatoeba-7726661-272533	If it were not for the snow, we could climb the mountain.	Dacă n-ar fi fost zăpadă, am fi putut să ne urcăm pe munte.	Dacă n-ar fi zăpada, am putea urca pe munte.	43.77	53.85	reformulare/lexical
+tatoeba-6576406-6576162	I need to get outside.	Am nevoie să ies.	Trebuie să ies afară.	37.58	100.0	reformulare/lexical
+tatoeba-12327942-12327827	I feel quite worn out.	Mă simt cam epuizat.	Mă simt destul de obosită.	26.25	75.0	reformulare/lexical
+tatoeba-10535248-6062430	Don't you watch the TV in the morning?	Nu te uiți la televizor dimineața?	Nu te uiţi la televizor dimineaţa?	76.7	33.33	reformulare/lexical
+tatoeba-12169678-7839691	They are old.	Sunt bătrâni.	Sunt bătrâni.	100.0	0.0	reformulare/lexical
+tatoeba-5185419-703091	It's hot in Kyoto in the summer.	E cald în Kyoto pe timpul verii.	E cald în Kyoto vara.	45.5	42.86	reformulare/lexical
+tatoeba-2536135-1342	I'm not a real fish, I'm just a mere plushy.	Nu sunt un pește real, sunt doar un pluș.	Eu nu sunt un peşte adevărat, eu sunt doar un simplu plushy.	48.58	66.67	reformulare/lexical
+tatoeba-10785017-1135532	I don't have time to waste.	Nu am timp de pierdut.	Nu am timp de pierdut.	100.0	0.0	reformulare/lexical
+tatoeba-8979758-8979740	I provided Tom with everything that he had needed.	I-am furnizat lui Tom tot ceea ce avea nevoie.	I-am dat lui Tom tot ce avea nevoie.	65.31	22.22	reformulare/lexical
+tatoeba-8269380-5747833	You have to accept it.	Trebuie să accepți.	Trebuie să accepţi.	82.02	33.33	reformulare/lexical
+tatoeba-5082541-5078223	Tom was liked by everybody.	Tom era plăcut de oricine.	Tom a fost plăcut de toată lumea.	34.46	80.0	reformulare/lexical
+tatoeba-7726512-434606	Do you like snow?	Îți place zăpada?	Îţi place zăpada?	84.8	33.33	reformulare/lexical
+tatoeba-4916573-3737755	Do you have any idea who Tom is planning to take to the dance?	Are cineva vreo idee pe cine a plănuit Tom să ducă la dans?	Ai idee pe cine plănuieşte Tom să ducă la dans?	58.83	38.46	reformulare/lexical
+tatoeba-8931243-2809545	Tom was so surprised he was speechless.	Tom era așa de surprins încât își pierduse glasul.	Tom a fost atât de surprins că a rămas fără cuvinte.	28.42	88.89	reformulare/lexical
+tatoeba-10747604-2270361	Don't even think that.	Nici să nu te gândești la asta.	Nici să nu te gândeşti.	61.26	42.86	reformulare/lexical
+tatoeba-13615572-5353442	I'll notify you when it's ready.	O să te anunț când este gata.	O să te anunţ când e gata.	60.3	28.57	reformulare/lexical
+tatoeba-6580604-6580503	Mary placed a plate stacked with pancakes on the table.	Mary a pus o farfurie plină de clătite pe masă.	Mary a pus o farfurie plină cu clătite pe masă.	87.06	10.0	reformulare/lexical
+tatoeba-12085396-7043207	Would you like to get a coffee together?	Ți-ar plăcea să bem o cafea împreună?	Vrei să bem o cafea împreună?	66.13	28.57	reformulare/lexical
+tatoeba-11789803-3682186	This happens to me as well.	Asta mi se întâmplă și mie.	Şi mie mi se întâmplă asta.	61.73	66.67	reformulare/lexical
+tatoeba-1136658-774903	I want to live in a big city.	Vreau să locuiesc într-un oraș mare.	Vreau să trăiesc într-un oraş mare.	64.51	33.33	reformulare/lexical
+tatoeba-5164218-396223	You should listen to his advice.	Trebuie să asculți de sfatul lui.	Ar trebui să-i asculţi sfatul.	36.27	100.0	reformulare/lexical
+tatoeba-6732203-3312713	We were just lucky this time.	Am fost doar norocoși de data asta.	Am avut noroc de data asta.	46.14	42.86	reformulare/lexical
+tatoeba-9631825-9631829	Weird.	Ciudat.	Ciudat.	100.0	0.0	reformulare/lexical
+tatoeba-6710037-847251	He is usually straightforward and sincere and thereby gains the confidence of those who meet him.	De obicei, el este direct și sincer și astfel câștigă încrederea celor care îl întâlnesc.	De obicei, el este sincer şi sincer şi astfel câştigă încrederea celor care îl întâlnesc.	77.95	26.67	reformulare/lexical
+tatoeba-8624626-7390120	He needs to regain his strength.	El trebuie să-și recapete forțele.	Trebuie să-şi recapete puterile.	52.13	60.0	reformulare/lexical
+tatoeba-8961860-1977547	Something is not right.	Ceva nu este în regulă!	Ceva nu e în regulă.	66.74	40.0	reformulare/lexical
+tatoeba-4965576-3822150	I'm very ashamed of myself.	Îmi este rușine de mine.	Mi-e foarte ruşine de mine.	51.05	60.0	reformulare/lexical
+tatoeba-8605243-2012676	I want to know the details.	Vreau să știu detaliile.	Vreau să ştiu detaliile.	80.05	25.0	reformulare/lexical
+tatoeba-1111389-433659	It's a nice day.	E o zi frumoasă.	E o zi frumoasă.	100.0	0.0	reformulare/lexical
+tatoeba-2705215-63229	What a big house you have!	Ce casă mare ai!	Ce casă mare ai!	100.0	0.0	reformulare/lexical
+tatoeba-8925670-7381347	Mary looked around her room.	Mary s-a uitat în jurul ei prin cameră.	Mary s-a uitat prin camera ei.	58.61	62.5	reformulare/lexical
+tatoeba-13940336-11055889	What are you hiding there?	Ce ascunzi acolo?	Ce ascunzi acolo?	100.0	0.0	reformulare/lexical
+tatoeba-2536357-1509	We must learn to live together as brothers, or we will perish together as fools.	Trebuie să învățăm să trăim împreună ca frații sau vom pieri împreună ca proștii.	Trebuie să învăţăm să trăim împreună ca fraţi, sau vom pieri împreună ca nebuni.	75.1	21.43	reformulare/lexical
+tatoeba-6699708-57136	This law will benefit the poor.	Această lege va aduce beneficii celor săraci.	Această lege îi va ajuta pe cei săraci.	42.47	57.14	reformulare/lexical
+tatoeba-3614714-1078093	A cat was on the table.	O pisică a fost pe masă.	O pisică era pe masă.	55.14	33.33	reformulare/lexical
+tatoeba-10785153-10785145	I came back because I wanted to come back.	Am revenit pentru că am vrut să revin.	M-am întors pentru că am vrut să mă întorc.	49.56	50.0	reformulare/lexical
+tatoeba-8619455-1963063	Tell me about your ship.	Spune-mi despre nava ta.	Spune-mi despre nava ta.	100.0	0.0	reformulare/lexical
+tatoeba-11541444-6439671	Tom is going to need that.	Tom va avea nevoie de asta.	Tom va avea nevoie de asta.	100.0	0.0	reformulare/lexical
+tatoeba-5206467-953629	I think I'm in trouble with my wife.	Cred că am dat de necaz cu nevastă-mea.	Cred că am probleme cu soţia mea.	28.91	62.5	reformulare/lexical
+tatoeba-12482669-3412971	Is there anything you can give me for the pain?	Ai ceva să-mi dai pentru durere?	Poţi să-mi dai ceva pentru durere?	73.23	33.33	reformulare/lexical
+tatoeba-6609749-2713221	This is a really nice watch.	Acesta este cu adevărat un ceas drăguț.	Acesta este un ceas foarte frumos.	40.12	57.14	reformulare/lexical
+tatoeba-14081284-14081282	Paris Saint Germain has a game against Manchester City this year.	Paris Saint Germain are anul acesta un meci împotriva lui Manchester City.	Paris Saint Germain are un meci împotriva oraşului Manchester anul acesta.	79.09	33.33	reformulare/lexical
+tatoeba-5232619-1027631	Did Tom meet the criteria for passing this class?	A îndeplinit Tom criteriile pentru a trece această clasă?	Tom a îndeplinit criteriile pentru a trece această clasă?	87.94	11.11	reformulare/lexical
+tatoeba-11354340-4054910	If you tell me the truth, I'll forgive you.	Dacă îmi spui adevărul, te iert.	Dacă-mi spui adevărul, te iert.	85.91	33.33	reformulare/lexical
+tatoeba-1291099-33426	Don't touch that button!	Nu atinge butonul acela!	Nu atinge butonul ăla!	73.81	25.0	reformulare/lexical
+tatoeba-10698392-8066727	I want to eat some apple pie.	Vreau să mănânc niște plăcintă cu mere.	Vreau să mănânc nişte plăcintă cu mere.	88.17	14.29	reformulare/lexical
+tatoeba-11469054-11518903	You should know.	Ar trebui să știi.	Ar trebui să ştii.	71.2	25.0	reformulare/lexical
+tatoeba-6542134-16104	You were late for work.	Ai întârziat la muncă.	Ai întârziat la muncă.	100.0	0.0	reformulare/lexical
+tatoeba-10733922-10733920	Go see what's going on!	Du-te și vezi ce se întâmplă!	Du-te şi vezi ce se întâmplă!	82.98	16.67	reformulare/lexical
+tatoeba-13907352-13907350	John, I put the breaktime sandwich in your school bag.	Ioan, am pus pachetul pentru prânz în ghiozdanul tău.	John, ţi-am pus sandvişul în geanta şcolii.	17.55	77.78	reformulare/lexical
+tatoeba-6814707-3304653	He could not support his family on his meager salary.	Nu își putea susține familia cu salariul său modest.	Nu putea să-şi întreţină familia cu salariul său slab.	54.78	44.44	reformulare/lexical
+tatoeba-12890925-1021038	Good job!	Bine lucrat!	Bună treabă!	12.12	100.0	reformulare/lexical
+tatoeba-11576296-11576278	Who is that tall knight?	Cine este acel cavaler înalt?	Cine e cavalerul ăla înalt?	47.34	60.0	reformulare/lexical
+tatoeba-5328889-1164198	Tom should get some rest.	Tom ar trebui să se odihnească nițel.	Tom ar trebui să se odihnească.	82.31	28.57	reformulare/lexical
+tatoeba-1064130-238474	We ran out of gas on the way to the theater.	Am rămas fără benzină la jumătatea drumului către teatru.	Am rămas fără benzină în drum spre teatru.	53.8	44.44	reformulare/lexical
+tatoeba-9014821-9014372	You are Romanian?	Ești româncă?	Eşti român?	50.44	100.0	reformulare/lexical
+tatoeba-2536276-1440	But the possibility seems unlikely.	Dar posibilitatea pare puțin probabilă.	Dar posibilitatea pare puţin probabilă.	88.92	20.0	reformulare/lexical
+tatoeba-7611466-8915545	The sun rose.	A răsărit soarele.	Soarele a răsărit.	57.98	100.0	reformulare/lexical
+tatoeba-6910896-4665578	Could Tom have been murdered?	Se poate ca Tom să fi fost ucis?	Ar fi putut fi ucis Tom?	18.02	87.5	reformulare/lexical
+tatoeba-10756767-10756479	I'll take care of her myself.	Mă voi ocupa eu însămi de ea.	Voi avea eu grijă de ea.	21.22	42.86	reformulare/lexical
+tatoeba-13848702-13848700	What do you need my mobile phone for?	Pentru ce ai nevoie de telefonul meu mobil?	Pentru ce ai nevoie de telefonul meu mobil?	100.0	0.0	reformulare/lexical
+tatoeba-12775362-2314924	I didn't have to try very hard.	Nu a trebuit să mă străduiesc prea mult.	Nu trebuia să mă străduiesc prea mult.	80.87	25.0	reformulare/lexical
+tatoeba-13617037-13611266	The hikers followed a sinuous path that twisted through the forest.	Drumeții au urmat o cărare sinuoasă care șerpuia prin pădure.	Excursioniştii au urmat o cale sinuoasă care a trecut prin pădure.	57.24	40.0	reformulare/lexical
+tatoeba-4946130-3330535	I wasn't competitive enough.	Nu am fost suficient de competitiv.	Nu am fost destul de competitiv.	62.37	16.67	reformulare/lexical
+tatoeba-6546039-17694	Don't you move from here.	Nu te mișca de aici.	Nu te mişca de aici.	72.0	20.0	reformulare/lexical
+tatoeba-6828909-1214438	A satellite was launched in Russia last year.	Un satelit a fost lansat în Rusia anul trecut.	Un satelit a fost lansat în Rusia anul trecut.	100.0	0.0	reformulare/lexical
+tatoeba-4885826-1635771	Mary works for an NGO in Africa.	Mary lucrează pentru un ONG în Africa.	Mary lucrează pentru un ONG din Africa.	87.17	14.29	reformulare/lexical
+tatoeba-698920-698895	Do you like this flower?	Îți place floarea aceasta?	Îţi place floarea asta?	69.39	50.0	reformulare/lexical
+tatoeba-13626450-13625967	We need to buy more snacks for the kids.	Trebuie să cumpărăm mai multe gustări pentru copii.	Trebuie să cumpărăm mai multe gustări pentru copii.	100.0	0.0	reformulare/lexical
+tatoeba-5141928-305455	They exchanged greetings.	Ei s-au salutat.	Au făcut schimb de salutări.	22.4	166.67	reformulare/lexical
+tatoeba-5138373-298753	He came down the hill on his bicycle.	El a coborât dealul pe bicicleta sa.	A coborât pe deal cu bicicleta.	49.93	71.43	reformulare/lexical
+tatoeba-10784031-2967432	Which way did she go?	Pe unde a luat-o?	Pe unde a luat-o?	100.0	0.0	reformulare/lexical
+tatoeba-7633947-10699550	He went silent for a while.	A tăcut o clipă.	A tăcut o vreme.	42.55	25.0	reformulare/lexical
+tatoeba-6723105-4400840	Presumably, the parrot escaped from the cage.	Probabil că papagalul a fugit din cușcă.	Probabil, papagalul a scăpat din cuşcă.	58.22	57.14	reformulare/lexical
+tatoeba-5087679-245025	It was very kind of you to lend me an umbrella.	A fost foarte drăguț din partea ta să-mi împrumuți o umbrelă.	A fost foarte drăguţ din partea ta să-mi împrumuţi o umbrelă.	85.3	18.18	reformulare/lexical
+tatoeba-13936648-13936641	The police has caught the perpetrator who broke into the bank.	Poliția l-a prins pe infractorul care a spart banca.	Poliţia l-a prins pe făptaşul care a intrat în bancă.	45.77	55.56	reformulare/lexical
+tatoeba-8585187-52156	Let's start right away.	Să începem fără întârziere.	Să începem imediat.	34.8	50.0	reformulare/lexical
+tatoeba-10099193-3738122	Can you ski well?	Poți să schiezi bine?	Poţi schia bine?	31.16	75.0	reformulare/lexical
+tatoeba-10790188-10790186	He has already explained the problem.	El a explicat deja problema.	El a explicat deja problema.	100.0	0.0	reformulare/lexical
+tatoeba-6578377-6577592	I wish I could skip this.	Aș vrea să pot sări peste asta.	Aş vrea să pot sări peste asta.	91.73	14.29	reformulare/lexical
+tatoeba-13204684-13204541	We don't have a Pope!	Nu avem Papă!	Nu avem un Papă!	62.21	33.33	reformulare/lexical
+tatoeba-2634352-2634345	I'm in a perfect world.	Sunt într-o lume perfectă.	Sunt într-o lume perfectă.	100.0	0.0	reformulare/lexical
+tatoeba-4981586-2243158	They hugged Tom.	Ei l-au îmbrățișat pe Tom.	L-au îmbrăţişat pe Tom.	57.21	40.0	reformulare/lexical
+tatoeba-9098146-6514058	Tom and Mary know exactly what they're doing.	Tom și Mary știu exact ceea ce fac.	Tom şi Mary ştiu exact ce fac.	55.38	37.5	reformulare/lexical
+tatoeba-10182863-3453437	Don't be so choosy.	Nu fi atât de pretențioasă.	Nu fi atât de pretenţios.	70.65	20.0	reformulare/lexical
+tatoeba-3608131-1153972	Hey! Come here please!	Hei! Vino aici, te rog!	Vino aici, te rog!	79.38	20.0	reformulare/lexical
+tatoeba-5221749-1026013	Tom doesn't like to be kept waiting for a long time.	Lui Tom nu-i place să fie ținut în așteptare pentru mult timp.	Lui Tom nu-i place să aştepte mult timp.	50.85	41.67	reformulare/lexical
+tatoeba-7992886-6530260	Tom is coming back home tonight.	Tom se întoarce diseară.	Tom se întoarce acasă în seara asta.	60.51	100.0	reformulare/lexical
+tatoeba-12317636-681392	Mary was lonely because the other students didn't talk to her.	Mary se simțea singură pentru că ceilalți studenți nu vorbeau cu ea.	Mary era singură pentru că ceilalţi studenţi nu vorbeau cu ea.	71.32	33.33	reformulare/lexical
+tatoeba-10005171-6344361	I couldn't find what Tom had hidden.	N-am putut găsi ceea ce Tom a ascuns.	Nu am putut găsi ceea ce Tom a ascuns.	93.25	25.0	reformulare/lexical
+tatoeba-12122443-12122438	Do you think it is too fast?	Crezi că este prea rapid?	Crezi că e prea repede?	50.79	40.0	reformulare/lexical
+tatoeba-11966875-1951403	I can't come here every time you call.	Nu pot veni aici de fiecare dată când suni.	Nu pot veni aici de fiecare dată când suni.	100.0	0.0	reformulare/lexical
+tatoeba-6574624-689811	Hush!	Șșt!	Taci!	5.95	100.0	reformulare/lexical
+tatoeba-12346746-5858714	I hated the idea.	Am urât ideea.	Am urât ideea.	100.0	0.0	reformulare/lexical
+tatoeba-11966871-2407842	I think I want to stay.	Cred că vreau să rămân.	Cred că vreau să rămân.	100.0	0.0	reformulare/lexical
+tatoeba-8774155-6581112	Slowly!	Încetișor!	Încet!	34.64	100.0	reformulare/lexical
+tatoeba-5138164-297727	He gave me a wink.	El mi-a făcut cu ochiul.	Mi-a făcut cu ochiul.	84.64	20.0	reformulare/lexical
+tatoeba-4847249-453392	I have to learn Japanese.	Trebuie sa învăț japoneza.	Trebuie să învăţ japoneza.	65.13	50.0	reformulare/lexical
+tatoeba-6732257-2300216	I came by to check on you.	Am venit să văd ce mai faci.	Am venit să văd ce faci.	73.03	14.29	reformulare/lexical
+tatoeba-4998308-3788711	May I have your email, please?	Îmi poți da adresa ta de email, te rog?	Îmi dai e-mailul tău, te rog?	30.15	66.67	reformulare/lexical
+tatoeba-5197053-4134142	I want to talk to the manager.	Vreau să vorbesc cu directorul.	Vreau să vorbesc cu managerul.	62.43	20.0	reformulare/lexical
+tatoeba-8961060-8960775	You must write the postcode on the envelope.	Trebuie să scrieți codul poștal pe plic.	Trebuie să scrii codul poştal pe plic.	74.88	28.57	reformulare/lexical
+tatoeba-9363013-47762	The murder remains a mystery.	Crima rămâne un mister.	Crima rămâne un mister.	100.0	0.0	reformulare/lexical
+tatoeba-13619625-869482	No, it's the least I can do.	Nu, măcar atât pot face.	Nu, măcar atât pot face.	100.0	0.0	reformulare/lexical
+tatoeba-8410725-2646924	Tom knows the system.	Tom știe sistemul.	Tom cunoaşte sistemul.	58.97	33.33	reformulare/lexical
+tatoeba-4934116-3238942	It's not safe to jump out of a moving truck.	Nu este sigur să sari dintr-un camion aflat în mișcare.	Nu este sigur să sari dintr-un camion în mișcare.	84.52	10.0	reformulare/lexical
+tatoeba-8766496-3050052	Thanks a lot for this funny and interesting lesson, my teacher!	Mulțumesc mult pentru această lecție amuzantă și interesantă, doamna profesoară!	Vă mulțumim pentru această lecție amuzant și interesant, profesorul meu!	62.71	60.0	reformulare/lexical
+tatoeba-8399333-247138	Be quiet while I am speaking.	Fii tăcut când vorbesc.	Taci din gură în timp ce vorbesc.	35.53	150.0	reformulare/lexical
+tatoeba-7589344-2241693	We've never met.	Nu ne-am cunoscut.	Nu ne-am întâlnit niciodată.	33.21	66.67	reformulare/lexical
+tatoeba-12337035-4664503	Frankly, I'm not overly concerned.	Să fiu sincer, nu mă simt prea îngrijorat.	Sincer, nu sunt prea îngrijorat.	62.67	50.0	reformulare/lexical
+tatoeba-8933236-2273838	We can't blame them.	Nu putem da vina pe ei.	Nu-i putem învinovăţi.	25.92	83.33	omisiune
+tatoeba-7992892-3821762	I have to buy one.	Trebuie să cumperi una.	Trebuie să cumpăr una.	70.04	25.0	reformulare/lexical
+tatoeba-9735772-8535115	He'll be lonely if she leaves.	El va fi singur dacă ea pleacă.	Se va simţi singur dacă pleacă.	59.13	42.86	reformulare/lexical
+tatoeba-4978300-2757334	Tom is either gay or bisexual, I think.	Cred că Tom este ori homosexual ori bisexual.	Tom este fie homosexual, fie bisexual, cred.	53.15	87.5	reformulare/lexical
+tatoeba-12304965-5740557	Sorry for the harsh words.	Scuze pentru cuvintele dure.	Îmi pare rău pentru cuvintele dure.	75.62	75.0	reformulare/lexical
+tatoeba-8002766-1955063	I can't think of anyone who hates you more than Tom does.	Nu mă pot gândi la nimeni care să te urască mai mult ca Tom.	Nu mă pot gândi la cineva care te urăşte mai mult decât Tom.	48.85	28.57	reformulare/lexical
+tatoeba-4812783-2234174	What's your idea?	Care este ideea ta?	Care e ideea ta?	66.34	25.0	reformulare/lexical
+tatoeba-10182861-278383	Look at the man crossing the street.	Uită-te la bărbatul care traversează strada.	Uită-te la omul care traversează strada.	78.15	16.67	reformulare/lexical
+tatoeba-408010-408011	I found a note on my desk, but I don't know whose it is.	Am găsit un bilet pe birou, dar nu știu al cui este.	Am găsit un bilet pe birou, dar nu ştiu al cui e.	82.39	16.67	reformulare/lexical
+tatoeba-5210515-967754	This book's new.	Cartea asta e nouă.	Cartea asta e nouă.	100.0	0.0	reformulare/lexical
+tatoeba-6068256-56020	This may be because of a change in people's attitude toward marriage and the sharp increase of fast food restaurants and convenience stores which are open 24 hours a day and enable young people to live more easily.	Asta poate fi datorită unei schimbări a atitudinii publicului față de căsătorie, precum și a creșterii vertiginoase a localurilor de tip fast food și a magazinelor mici, deschise 24 de ore și care oferă tinerilor un trai mai lejer.	Acest lucru se poate datora schimbării atitudinii oamenilor faţă de căsătorie şi creşterii accentuate a restaurantelor fast - food şi a magazinelor care sunt deschise 24 de ore pe zi şi care le permit tinerilor să trăiască mai uşor.	44.81	76.92	reformulare/lexical
+tatoeba-4694444-2203139	You're old.	Ești în vârstă.	Eşti bătrân.	13.34	100.0	reformulare/lexical
+tatoeba-12999061-12999075	We hugged in silence, he got on the train and I never saw him again.	Ne-am îmbrățișat în tăcere, s-a urcat în tren și nu l-am mai văzut niciodată.	Ne-am îmbrăţişat în tăcere, s-a urcat în tren şi nu l-am mai văzut niciodată.	85.46	14.29	reformulare/lexical
+tatoeba-11521952-3619395	I'm afraid I have to turn you down.	Din păcate, trebuie să vă refuz.	Mă tem că trebuie să te refuz.	44.84	66.67	reformulare/lexical
+tatoeba-10332387-7146055	Tom and Mary are getting married on Monday.	Tom și Maria se căsătoresc Luni.	Tom şi Mary se căsătoresc luni.	55.56	33.33	reformulare/lexical
+tatoeba-862344-27323	Generally speaking, men are taller than women.	În general, bărbaţii sunt mai înalţi decât femeile.	În general, bărbaţii sunt mai înalţi decât femeile.	100.0	0.0	reformulare/lexical
+tatoeba-8961144-8958835	Our washing machine is in the basement.	Mașina noastră de spălat se află la subsol.	Maşina noastră de spălat e la subsol.	69.24	37.5	reformulare/lexical
+tatoeba-11631734-11629688	Sadness and happiness are opposite feelings.	Tristețea și fericirea sunt sentimente opuse.	Tristeţea şi fericirea sunt sentimente opuse.	83.68	33.33	reformulare/lexical
+tatoeba-5247545-1029214	Tom doesn't believe Mary at all.	Tom nu o crede deloc pe Mary.	Tom nu o crede deloc pe Mary.	100.0	0.0	reformulare/lexical
+tatoeba-4184077-4135020	Tom and Mary were sitting at the kitchen table, talking.	Tom și Mary stăteau la masa din bucătărie, vorbind.	Tom şi Mary stăteau la masa din bucătărie, vorbind.	92.47	11.11	reformulare/lexical
+tatoeba-10787489-1492150	Why are you following me?	De ce mă urmăriți?	De ce mă urmăreşti?	69.68	25.0	reformulare/lexical
+tatoeba-8190312-8111381	I was born in a Muslim-majority country.	M-am născut într-o țară cu majoritate musulmană.	M-am născut într-o ţară musulmană-majoritate.	72.37	57.14	reformulare/lexical
+tatoeba-13814653-2545713	Tom wears a tie to work.	Tom poartă o cravată la lucru.	Tom poartă cravată la muncă.	59.47	33.33	reformulare/lexical
+tatoeba-7007484-2995372	Does anybody here know how this thing works?	Știe careva de pe aici cum merge acest lucru?	Ştie cineva cum funcţionează chestia asta?	18.79	88.89	reformulare/lexical
+tatoeba-12133751-12133726	The squirrel is on the roof.	Veverița e pe acoperiș.	Veveriţa e pe acoperiş.	68.13	50.0	reformulare/lexical
+tatoeba-12890344-12891874	I consider him a true friend.	Îl socotesc un prieten adevărat.	Îl consider un prieten adevărat.	65.41	20.0	reformulare/lexical
+tatoeba-10270709-10270625	Some of the pupils were absent because of flu.	Unii dintre elevi au lipsit din cauza gripei.	Unii dintre elevi au fost absenţi din cauza gripei.	74.98	25.0	reformulare/lexical
+tatoeba-6798525-2663334	There's no problem whatsoever.	Nu există nici un fel de problemă.	Nu e nici o problemă.	38.23	57.14	reformulare/lexical
+tatoeba-8616394-8213367	My computer is defective.	Calculatorul meu este defect.	Computerul meu e defect.	46.9	50.0	reformulare/lexical
+tatoeba-5214341-1023734	Why would Tom do such a thing?	De ce ar face Tom un astfel de lucru?	De ce ar face Tom aşa ceva?	44.33	44.44	reformulare/lexical
+tatoeba-9622562-6056974	All I know is that he was at a party.	Tot ce știu este că el a fost la o petrecere.	Tot ce ştiu e că a fost la o petrecere.	64.29	27.27	reformulare/lexical
+tatoeba-4988266-4988321	The waves usually break when they reach the shore.	De obicei valurile se sparg când ajung la țărm.	Valurile se sparg de obicei când ajung la ţărm.	71.0	22.22	reformulare/lexical
+tatoeba-6587186-269510	There is an acute shortage of water.	Există o lipsă acută de apă.	Există o penurie acută de apă.	62.7	16.67	reformulare/lexical
+tatoeba-12092551-9189264	I don't agree with that opinion.	Nu sunt de acord cu părerea aia.	Nu sunt de acord cu această opinie.	57.29	28.57	reformulare/lexical
+tatoeba-10737214-9832939	Let's drink smoothies.	Hai să bem smoothie-uri.	Să bem piureuri.	19.68	50.0	reformulare/lexical
+tatoeba-5126445-282410	He that knows little often repeats it.	Cel care știe puține repetă aceleași lucruri.	Cel care stie prea putin o repeta.	29.64	71.43	reformulare/lexical
+tatoeba-584045-584033	To think what we do not feel is to lie to ourselves, in the same way that we lie to others when we say what we do not think.	Să gândim ceea ce nu simțim înseamnă sa ne mințim pe noi înșine, în același mod în care ii mințim pe ceilalți când nu spunem ceea ce gândim.	Când ne gândim că ceea ce nu simţim este să ne minţim pe noi înşine, în acelaşi mod în care îi minţim pe alţii când spunem ceea ce nu gândim.	56.51	46.43	reformulare/lexical
+tatoeba-13841455-13841450	In order to call Germany, dial a four and a nine.	Pentru a suna Germania, formați un patru și un nouă.	Pentru a apela Germania, formaţi un patru şi un nouă.	68.21	30.0	reformulare/lexical
+tatoeba-10741829-10741826	The children were asked to head straight home.	Copiii au fost rugați să se îndrepte direct spre casă.	Copiilor li s-a cerut să meargă direct acasă.	27.5	80.0	reformulare/lexical
+tatoeba-3745345-3221758	You don't know the truth.	Nu știi adevărul.	Nu ştii adevărul.	78.95	33.33	reformulare/lexical
+tatoeba-8900012-2544835	I'll stay a few more days.	Voi mai sta vreo câteva zile.	Mai stau câteva zile.	53.15	50.0	reformulare/lexical
+tatoeba-2706009-10693922	Swim for as long as you can.	Înoată cât încă poți.	Înoată cât poţi de mult.	44.77	75.0	reformulare/lexical
+tatoeba-698914-698906	He loves to fish.	Lui îi place să pescuiască.	Îi place să pescuiască.	82.79	20.0	reformulare/lexical
+tatoeba-6871428-715787	People with physical disabilities abhor being pitied.	Persoanele cu dizabilități fizice detestă să fie compătimite.	Oamenii cu dizabilităţi fizice urăsc să fie compătimiţi.	52.73	50.0	reformulare/lexical
+tatoeba-5328898-1164191	Tom should still be in bed.	Tom ar trebui să fie încă în pat.	Tom ar trebui să fie încă în pat.	100.0	0.0	reformulare/lexical
+tatoeba-9063018-5738421	Could you be more concrete?	Ai putea fi mai concret?	Ai putea fi mai concret?	100.0	0.0	reformulare/lexical
+tatoeba-5144504-20086	All that glitters is not gold.	Nu tot ceea ce strălucește este aur.	Toate sclipiciurile alea nu sunt aur.	16.17	85.71	reformulare/lexical
+tatoeba-14045223-14045220	The children want to read everything again.	Copiii vor să citească totul din nou.	Copiii vor să citească totul din nou.	100.0	0.0	reformulare/lexical
+tatoeba-11491843-13677903	We will not let you become president.	Nu te vom lăsa să devii președinte.	Nu te vom lăsa să devii preşedinte.	86.32	14.29	reformulare/lexical
+tatoeba-5301983-271235	How long is the Seto Bridge?	Cât de lung este Podul Seto?	Cât timp este podul Seto?	44.14	33.33	reformulare/lexical
+tatoeba-2536435-1584	Seeing that you're not surprised, I think you must have known.	Văzând că nu ești surprins, cred că trebuie să fi știut.	Văzând că nu eşti surprins, cred că ai ştiut.	61.13	45.45	reformulare/lexical
+tatoeba-10733123-1142794	I would like to do more.	Aș dori să fac mai mult.	Aş vrea să fac mai mult.	64.99	33.33	reformulare/lexical
+tatoeba-3209190-242745	How fine it is today.	Ce bine e azi!	Ce bine e azi.	87.72	25.0	reformulare/lexical
+tatoeba-10046265-5153354	Tom's French has gotten better.	Franceza lui Tom s-a îmbunătățit.	Franceza lui Tom s-a îmbunătăţit.	88.37	20.0	reformulare/lexical
+tatoeba-13734498-13734493	I am in favor of us taking the underground.	Sunt de acord să luăm metroul.	Sunt de acord să luăm subteranul.	68.53	16.67	reformulare/lexical
+tatoeba-12293863-7736705	I can't give you that much money.	Nu pot să-ți dau așa de mulți bani.	Nu-ţi pot da atâţia bani.	20.72	75.0	reformulare/lexical
+tatoeba-8935632-2645698	We could've helped Tom.	L-am fi putut ajuta pe Tom.	L-am fi putut ajuta pe Tom.	100.0	0.0	reformulare/lexical
+tatoeba-1981928-1972649	Show me.	Arată-mi.	Arată-mi.	100.0	0.0	reformulare/lexical
+tatoeba-11540180-10766733	Don't get it wrong.	Nu mă înțelege greșit.	Nu mă înţelege greşit.	58.42	50.0	reformulare/lexical
+tatoeba-6690890-73378	He'll be along in ten minutes.	El va fi aici în zece minute.	Va veni în zece minute.	59.56	42.86	reformulare/lexical
+tatoeba-11979763-13320086	Stop the motor!	Oprește motorul!	Opreşte motorul!	71.2	50.0	reformulare/lexical
+tatoeba-5205075-953114	Are you seriously thinking about eating all that?	Te gândești serios să mănânci toată aia?	Chiar te gândeşti să mănânci toate astea?	50.62	71.43	reformulare/lexical
+tatoeba-8881359-4847674	"What's your phone number? ""It's 1234-5678."""	„Care este numărul tău de telefon?” „Este 1234-5678.”	"Care e numărul tău de telefon? ""E 1234-5678."""	67.63	62.5	reformulare/lexical
+tatoeba-6639825-6015023	Solar power is becoming increasingly cheaper.	Energia solară devine din ce în ce mai ieftină.	Energia solară devine din ce în ce mai ieftină.	100.0	0.0	reformulare/lexical
+tatoeba-13553156-3962717	Marriage is the main cause of divorce.	Căsătoria este principala cauză a divorțului.	Căsătoria este principala cauză a divorţului.	90.44	16.67	reformulare/lexical
+tatoeba-11983005-6087975	I wish that you wouldn't do that.	Mi-ar plăcea să nu o faceți.	Aş vrea să nu faci asta.	24.79	66.67	reformulare/lexical
+tatoeba-12333247-9681889	We don't want any more people to die.	Nu vrem să mai moară oameni.	Nu mai vrem să moară alţi oameni.	58.15	33.33	reformulare/lexical
+tatoeba-9567450-3814764	His question puzzles me.	Întrebarea lui mă uimește.	Întrebarea lui mă nedumereşte.	65.58	25.0	reformulare/lexical
+tatoeba-4882080-4308754	Sure, gladly.	Desigur, cu plăcere.	Sigur, cu plăcere.	82.56	33.33	reformulare/lexical
+tatoeba-8626133-3448779	Tom tried to be tactful.	Tom a încercat să fie diplomat.	Tom a încercat să fie plin de tact.	66.2	50.0	reformulare/lexical
+tatoeba-2229175-630767	Life is hard.	Viața este greu.	Viaţa e grea.	25.25	100.0	reformulare/lexical
+tatoeba-8567406-319140	Father is away now.	Tata e plecat acum.	Tata e plecat acum.	100.0	0.0	reformulare/lexical
+tatoeba-11529467-2359697	I've got some ideas.	Am niște idei.	Am câteva idei.	31.78	33.33	reformulare/lexical
+tatoeba-11860818-11860789	That fish cannot see because he does not have eyes.	Acel pește nu poate vedea pentru că nu are ochi.	Peştele ăla nu poate vedea pentru că nu are ochi.	77.88	20.0	reformulare/lexical
+tatoeba-706130-296856	He writes books.	El scrie cărți.	Scrie cărţi.	46.98	66.67	reformulare/lexical
+tatoeba-2536237-1401	Thanks for having explained to me at last why people take me for an idiot.	Mulțumesc pentru că mi-ai explicat în sfârșit de ce oamenii mă iau de idiot.	Mulţumesc că mi-ai explicat în sfârşit de ce oamenii mă iau drept idiot.	70.87	28.57	reformulare/lexical
+tatoeba-1279240-257235	I like dogs very much.	Îmi plac foarte mult câinii.	Îmi plac câinii foarte mult.	71.33	60.0	reformulare/lexical
+tatoeba-4876627-1140159	I no longer wish to be a part of this project.	Nu mai vreau să iau parte la acest proiect.	Nu mai vreau să fac parte din acest proiect.	69.12	22.22	reformulare/lexical
+tatoeba-11510465-68196	That castle is beautiful.	Acel castel este frumos.	Castelul ăla e frumos.	43.6	75.0	reformulare/lexical
+tatoeba-6794432-315126	She could not cope with anxiety.	Ea nu a putut să facă față anxietății.	Ea nu a putut face faţă îngrijorării.	36.97	50.0	reformulare/lexical
+tatoeba-8961856-8957186	You have to read this document.	Trebuie să citești acest document.	Trebuie să citeşti acest document.	86.84	20.0	reformulare/lexical
+tatoeba-9263229-7390039	She might still change her mind.	Încă e posibil ca ea să se răzgândească.	S-ar putea să se răzgândească.	57.61	62.5	reformulare/lexical
+tatoeba-12884816-2733307	Its origin and purpose is still a total mystery.	Originea și scopul său este încă un mister total.	Originea și scopul său este încă un mister total.	100.0	0.0	reformulare/lexical
+tatoeba-8881331-5933566	I have no options left.	Nu mai am opțiuni.	Nu mai am de ales.	36.45	50.0	reformulare/lexical
+tatoeba-10756807-10756370	I bought his belt.	I-am cumpărat centura.	I-am cumpărat cureaua.	65.53	33.33	reformulare/lexical
+tatoeba-14007884-14007883	The final takes place on ninth September.	Finala are loc pe nouă septembrie.	Finala are loc pe 9 septembrie.	76.68	16.67	reformulare/lexical
+tatoeba-11983192-2236916	Tom is watching.	Tom veghează.	Tom se uită.	15.07	100.0	reformulare/lexical
+tatoeba-10252295-7404652	He said that he's ready.	El a spus că este pregătit.	A spus că e pregătit.	62.91	33.33	reformulare/lexical
+tatoeba-1136682-421374	If we continue like this, it's as clear as day that the Japan of five years on will be in decline.	E clar ca bună ziua că, dacă vom continua aşa, în cinci ani Japonia va intra în declin.	Dacă vom continua aşa, este la fel de clar ca ziua în care Japonia de cinci ani va fi în declin.	57.54	61.11	reformulare/lexical
+tatoeba-2536330-1490	You can't expect me to always think of everything!	Nu te poți aștepta să mă gândesc mereu la tot!	Nu te poţi aştepta să mă gândesc mereu la toate!	76.44	30.0	reformulare/lexical
+tatoeba-1137777-39162	Watching TV is fun.	Privitul la televizor este distractiv.	E distractiv să te uiţi la televizor.	55.33	140.0	reformulare/lexical
+tatoeba-12073374-8017868	Mennad shouldn't be shy.	Mennad nu ar trebui să fie timid.	Mennad n-ar trebui să fie timid.	85.15	28.57	reformulare/lexical
+tatoeba-11726707-510850	I have time tomorrow morning.	Am timp mâine dimineață.	Am timp mâine dimineaţă.	86.06	25.0	reformulare/lexical
+tatoeba-5185428-703118	English is pretty hard, isn't it?	Engleza este destul de grea, nu-i așa?	Engleza e destul de grea, nu-i aşa?	76.77	28.57	reformulare/lexical
+tatoeba-5131077-285147	Please call him up.	Te rog să-l suni.	Te rog, sună-l.	36.76	75.0	reformulare/lexical
+tatoeba-13791658-13791656	Here I am with my best friend in Aachen.	Aici sunt cu cel mai bun prieten al meu în Aachen.	Aici sunt cu cel mai bun prieten al meu din Aachen.	89.96	9.09	reformulare/lexical
+tatoeba-6856256-6069688	No doubt he is your son.	Fără îndoială că el este fiul tău.	Fără îndoială că e fiul tău.	76.34	28.57	reformulare/lexical
+tatoeba-8624453-258949	I am interested in old cities in the world.	Mă interesează orașele vechi ale lumii.	Mă interesează oraşele vechi din lume.	64.79	50.0	reformulare/lexical
+tatoeba-5120437-276149	Somebody touched me.	Cineva m-a atins.	Cineva m-a atins.	100.0	0.0	reformulare/lexical
+tatoeba-14096025-14096018	I had a discussion with the boss. Everything will be fine.	Am avut o discuție cu șeful. Totul va fi bine.	Am avut o discuţie cu şeful, totul va fi bine.	66.89	20.0	reformulare/lexical
+tatoeba-13596829-3839941	All that read this are beautiful.	Toți cei care citesc asta sunt frumoși.	Tot ce a citit acest lucru sunt frumoase.	35.64	100.0	reformulare/lexical
+tatoeba-14019160-14019154	The new manager is very professional.	Noul manager este foarte profesionist.	Noul manager este foarte profesionist.	100.0	0.0	reformulare/lexical
+tatoeba-12355737-12355727	I do not know what reason there was why you did not send me a letter.	Nu știu ce motiv a fost pentru care nu mi-ai trimis o scrisoare.	Nu ştiu de ce nu mi-ai trimis o scrisoare.	53.13	53.85	reformulare/lexical
+tatoeba-4538810-54669	You're crazy to buy such an expensive bike.	Ești nebună să cumperi o bicicletă atât de scumpă.	Eşti nebun să cumperi o bicicletă atât de scumpă.	86.7	22.22	reformulare/lexical
+tatoeba-11509276-11509275	There are thousands of stars in the universe.	Există mii de stele în univers.	Sunt mii de stele în univers.	76.28	16.67	reformulare/lexical
+tatoeba-5406418-3723434	Tom is about the same age as you, I suppose.	Presupun că Tom este de aproximativ aceeași vârstă cu tine.	Tom are cam aceeaşi vârstă ca şi tine, presupun.	36.58	100.0	reformulare/lexical
+tatoeba-6578322-4889786	Do you see a resemblance?	Vezi vreo asemănare?	Vezi o asemănare?	66.68	33.33	reformulare/lexical
+tatoeba-3869149-51919	I would like a steak with a baked potato.	Vreau friptură cu cartof copt.	Aş vrea o friptură cu un cartof copt.	69.63	80.0	reformulare/lexical
+tatoeba-13613617-9042416	Tom wasn't waiting at the gate.	Tom nu aștepta la poartă.	Tom nu aştepta la poartă.	80.05	20.0	reformulare/lexical
+tatoeba-1136728-19074	When the teacher is very strict, the students must mind their P's and Q's.	Când profesorul este foarte sever, elevii trebuie să-și revizuiască manierele.	Când profesorul este foarte strict, elevii trebuie să aibă grijă de P şi Q.	57.91	80.0	reformulare/lexical
+tatoeba-9071538-5828902	I was cold.	Îmi era frig.	Mi-era frig.	64.69	66.67	reformulare/lexical
+tatoeba-10800601-8307625	I think I owe you an explanation.	Cred că îți datorez o explicație.	Cred că-ţi datorez o explicaţie.	69.73	50.0	reformulare/lexical
+tatoeba-719094-702472	Colorless green ideas sleep furiously.	Idei verzi incolore dorm razant.	Ideile verzi necolorate dorm furios.	38.04	60.0	reformulare/lexical
+tatoeba-5120466-275351	Do you have safety deposit boxes?	Ai casete de valori?	Aveţi cutii de valori?	48.67	50.0	reformulare/lexical
+tatoeba-5120383-276188	Who buried the gold bars here?	Cine a îngropat lingourile de aur aici?	Cine a îngropat lingourile de aur aici?	100.0	0.0	reformulare/lexical
+tatoeba-7588665-5961999	One time is enough.	O dată ajunge.	O singură dată e de ajuns.	32.36	133.33	adăugire
+tatoeba-2568522-1921	Most people have a great disinclination to get out of bed early, even if they have to.	Cei mai mulți oameni au mari reticențe în a se da jos din pat devreme, chiar dacă trebuie să facă asta.	Majoritatea oamenilor au o mare nelămurire să se dea jos din pat devreme, chiar dacă trebuie.	53.57	61.9	reformulare/lexical
+tatoeba-10120031-1767291	You can't blame her.	Nu poți să dai vina pe ea.	N-o poţi învinovăţi.	12.14	100.0	omisiune
+tatoeba-5138311-298960	He certainly is smart.	El e cu siguranță isteț.	Cu siguranţă e deştept.	35.81	80.0	reformulare/lexical
+tatoeba-12327959-12327750	Our guests are about to arrive.	Invitații noștri sunt pe cale să sosească.	Oaspeţii noştri sunt pe cale să sosească.	69.73	28.57	reformulare/lexical
+tatoeba-8435904-305199	Their employees live in.	Angajații lor trăiesc la locul de muncă.	Angajaţii lor locuiesc aici.	31.85	85.71	reformulare/lexical
+tatoeba-8769092-4139478	I'll be there in a while.	O să fiu acolo în curând.	Voi fi acolo într-o vreme.	28.57	83.33	reformulare/lexical
+tatoeba-5164127-396746	The students are back.	Studenții revin.	Elevii s-au întors.	14.46	150.0	reformulare/lexical
+tatoeba-12324127-5158776	Who do you think you're talking to?	Cu cine crezi că vorbești?	Cu cine crezi că vorbeşti?	84.02	20.0	reformulare/lexical
+tatoeba-6578325-240330	I broke my leg in a traffic accident.	Mi-am rupt piciorul într-un accident de mașină.	Mi-am rupt piciorul într-un accident rutier.	78.61	28.57	reformulare/lexical
+tatoeba-1346251-1346180	I'll wash your mouth out with soap!	O să îţi spăl gura cu săpun!	O să-ţi spăl gura cu săpun!	84.02	28.57	reformulare/lexical
+tatoeba-10746396-5848998	Things won't be getting any better.	Lucrurile nu se vor îmbunătăți.	Lucrurile nu se vor îmbunătăţi.	89.57	20.0	reformulare/lexical
+tatoeba-1056696-1056713	How difficult is it to find a job?	Cât de greu este să îți găsești un loc de muncă?	Cât de greu e să-ţi găseşti un loc de muncă?	68.15	36.36	reformulare/lexical
+tatoeba-8421020-56107	My cholesterol levels are high.	Am colesterolul crescut.	Nivelul colesterolului meu este ridicat.	51.25	166.67	reformulare/lexical
+tatoeba-5185430-703117	The author is Brazilian.	Autorul e brazilian.	Autorul este brazilian.	84.77	33.33	reformulare/lexical
+tatoeba-5001275-10717979	They had never played together until they formed a band.	Ei nu cântaseră niciodată împreună până ca ei să formeze o trupă.	Ei nu au cântat niciodată împreună până când au format o trupă.	59.88	50.0	reformulare/lexical
+tatoeba-5027164-9131618	I met the children whose parent has recovered.	I-am întâlnit pe copiii al căror părinte s-a însănătoșit.	Am întâlnit copiii al căror părinte şi-a revenit.	56.89	44.44	reformulare/lexical
+tatoeba-9638366-2647116	Maybe you were right.	Poate ai avut dreptate.	Poate ai avut dreptate.	100.0	0.0	reformulare/lexical
+tatoeba-8289190-5399506	A friend is hard to find and easy to lose.	Un prieten este greu de găsit și ușor de pierdut.	Un prieten e greu de găsit şi uşor de pierdut.	72.18	30.0	reformulare/lexical
+tatoeba-10733631-4496213	Press the button.	Apasă butonul.	Apasă butonul.	100.0	0.0	reformulare/lexical
+tatoeba-10006108-8546739	A male giraffe uses its neck as a weapon.	O girafă mascul își folosește gâtul pe post de armă.	Un bărbat girafă îşi foloseşte gâtul ca armă.	38.88	80.0	reformulare/lexical
+tatoeba-8608232-6524852	Tom and Mary were both silent for a while.	Și Tom și Mary au rămas tăcuți pentru ceva timp.	Tom şi Mary au tăcut o vreme.	24.19	70.0	reformulare/lexical
+tatoeba-10182845-66348	You will succeed some day.	Vei reuși într-o zi.	Vei reuşi într-o zi.	74.1	25.0	reformulare/lexical
+tatoeba-10731891-6663973	Tom isn't as clean as I am.	Tom nu este la fel de curat ca mine.	Tom nu e la fel de curat ca mine.	83.18	11.11	reformulare/lexical
+tatoeba-5345661-2644284	Tom was very disappointed.	Tom a fost foarte dezamăgit.	Tom a fost foarte dezamăgit.	100.0	0.0	reformulare/lexical
+tatoeba-8385190-7593123	I want to buy a shirt for my sister.	Vreau să cumpăr o cămașă pentru sora mea.	Vreau să cumpăr un tricou pentru sora mea.	69.99	25.0	reformulare/lexical
+tatoeba-8411962-1137086	The scores are standardized.	Notele sunt standardizate.	Scorurile sunt standardizate.	79.74	33.33	reformulare/lexical
+tatoeba-5164098-1024447	Tom met with an unfortunate accident.	Tom s-a confruntat cu un accident nefericit.	Tom a avut un accident nefericit.	56.8	42.86	reformulare/lexical
+tatoeba-12072586-12072579	I saw them working with the children in the garden.	Eu Ie-am văzut lucrând cu copiii în grădină.	I-am văzut lucrând cu copiii în grădină.	90.4	25.0	reformulare/lexical
+tatoeba-6856620-4498286	I wholeheartedly endorse this decision.	Susțin din toată inima această decizie.	Susţin din toată inima această decizie.	90.27	16.67	reformulare/lexical
+tatoeba-8881348-5109378	I'd like to go to Paris now.	Aș vrea să merg la Paris acum.	Aş vrea să merg la Paris acum.	91.33	14.29	reformulare/lexical
+tatoeba-11893519-11893474	We are going to wash the car.	Vom spăla mașina.	O să spălăm maşina.	28.06	133.33	reformulare/lexical
+tatoeba-9409028-6348697	I want Tom to move to Boston.	Vreau ca Tom să se mute la Boston.	Vreau ca Tom să se mute la Boston.	100.0	0.0	reformulare/lexical
+tatoeba-1192802-682116	None of the old trees survived the fire.	Niciunul dintre copacii bătrâni nu a supraviețuit focului.	Nici unul din copacii vechi nu a supravieţuit focului.	65.5	62.5	reformulare/lexical
+tatoeba-4809239-262364	I'd like to order the same.	Aș dori să comand același lucru.	Aş vrea să comand acelaşi lucru.	61.78	50.0	reformulare/lexical
+tatoeba-14023887-12500353	Did you get the car going?	Ai reușit să pornești mașina?	Ai pornit maşina?	21.81	80.0	reformulare/lexical
+tatoeba-12496698-12480138	That blue dress looks great on you.	Rochia albastră îți stă foarte bine.	Rochia aia albastră arată grozav pe tine.	47.89	83.33	reformulare/lexical
+tatoeba-10732958-852690	Taro, go brush your teeth.	Taro, mergi să te speli pe dinți.	Taro, du-te şi spală-te pe dinţi.	28.05	71.43	reformulare/lexical
+tatoeba-7058901-250147	Please give me a glass of water.	Te rog dă-mi un pahar de apă.	Te rog, dă-mi un pahar cu apă.	64.52	28.57	reformulare/lexical
+tatoeba-5177798-632482	I think that you won't be able to do it.	Cred că nu o vei putea face.	Cred că nu vei putea s-o faci.	60.29	42.86	reformulare/lexical
+tatoeba-5142971-305084	They have two daughters.	Ei au două fiice.	Au două fiice.	76.01	25.0	reformulare/lexical
+tatoeba-1136533-272950	The teacher gave us a lot of homework.	Profesoara ne-a dat o mulțime de teme pentru acasă.	Profesorul ne-a dat o mulțime de teme.	61.42	44.44	reformulare/lexical
+tatoeba-12073390-744817	Why are you so sad?	De ce ești atât de tristă?	De ce eşti atât de tristă?	80.05	16.67	reformulare/lexical
+tatoeba-8961103-8960018	Did you not understand?	Nu ai înțeles?	N-ai înţeles?	40.47	100.0	reformulare/lexical
+tatoeba-1138063-51743	All parents like to have their children praised.	Tuturor părinților le place să-și vadă copiii lăudați.	Tuturor părinţilor le place să - şi laude copiii.	59.5	75.0	reformulare/lexical
+tatoeba-12126256-12126192	I lived in Siberia for a long time.	Am trăit mult timp în Siberia.	Am trăit în Siberia mult timp.	72.68	66.67	reformulare/lexical
+tatoeba-6620861-4929374	To do good to others is a meritorious act; to hurt others is a sin.	A face bine celorlalți este un act meritoriu; a răni pe alții este un păcat.	A face bine altora este un act meritorial; a - i răni pe alţii este un păcat.	66.78	33.33	termen netradus
+tatoeba-1136652-680547	We live in a global community.	Trăim într-o comunitate globală.	Trăim într-o comunitate globală.	100.0	0.0	reformulare/lexical
+tatoeba-12474972-13320079	Teach me!	Învață-mă!	Învaţă-mă!	48.3	100.0	reformulare/lexical
+tatoeba-11192016-11131776	The chicken eats a butterfly.	Găina mânăncă un fluture.	Puiul mănâncă un fluture.	58.86	50.0	reformulare/lexical
+tatoeba-8433818-2044385	Make me happy.	Fă-mă fericit.	Fă-mă fericit.	100.0	0.0	reformulare/lexical
+tatoeba-2536071-1292	I don't know if I have the time.	Nu știu dacă am timp.	Nu ştiu dacă am timp.	82.02	20.0	reformulare/lexical
+tatoeba-8002758-2012087	Do you want some aspirin?	Vrei o aspirină?	Vrei nişte aspirină?	64.07	33.33	reformulare/lexical
+tatoeba-5181894-288201	He measured the length of the bed.	A măsurat lungimea patului.	A măsurat lungimea patului.	100.0	0.0	reformulare/lexical
+tatoeba-8563978-6824201	Let Tom come in.	Lasă-l pe Tom să intre.	Lasă-l pe Tom să intre.	100.0	0.0	reformulare/lexical
+tatoeba-11962500-3762213	For Christ's sake, stop it!	Pentru numele lui Dumnezeu, oprește-te!	Pentru numele lui Dumnezeu, opreşte-te!	88.92	20.0	reformulare/lexical
+tatoeba-5129103-283445	He broke into a house.	El a spart o casă.	A intrat într-o casă.	30.41	60.0	reformulare/lexical
+tatoeba-5301999-2879088	She measured the length of the room.	Ea a măsurat lungimea camerei.	A măsurat lungimea camerei.	88.68	20.0	reformulare/lexical
+tatoeba-1137589-727139	He sent a word that they had arrived safely.	A trimis vorbă că au ajuns în siguranță.	El a trimis un cuvânt că au ajuns în siguranță.	69.95	37.5	reformulare/lexical
+tatoeba-10155020-8351286	I'd like to speak to Tom Jackson, please.	Aș vrea să vorbesc cu Tom Jackson, vă rog.	Aş vrea să vorbesc cu Tom Jackson, vă rog.	94.12	11.11	reformulare/lexical
+tatoeba-8809609-3070183	This is a such good student.	Acesta este un student foarte bun.	E un elev atât de bun.	16.24	83.33	reformulare/lexical
+tatoeba-6910885-42336	It is just an act.	Este doar un joc.	Este doar un act.	66.8	25.0	reformulare/lexical
+tatoeba-10162479-43980	The hat fits her perfectly.	Pălăria i se potrivește perfect.	Pălăria i se potriveşte perfect.	85.76	20.0	termen netradus
+tatoeba-10744051-10744049	Was I supposed to remember that?	Trebuia să-mi amintesc asta?	Trebuia să-mi amintesc asta?	100.0	0.0	reformulare/lexical
+tatoeba-7578087-7472023	Tom and Mary returned to their hotel room.	Tom și Mary s-au întors în camera lor de hotel.	Tom şi Mary s-au întors în camera lor de hotel.	91.39	10.0	reformulare/lexical
+tatoeba-3614256-69877	What do you think, Miss West?	Ce credeți, domnișoară West?	Ce părere ai, dră West?	30.61	75.0	reformulare/lexical
+tatoeba-4929650-471483	The shirt needs ironing.	Cămașa trebuie să fie călcată.	Cămaşa trebuie călcată.	61.88	60.0	reformulare/lexical
+tatoeba-702189-259236	I lost my son about a decade ago.	L-am pierdut pe fiul meu acum aproape un deceniu.	Mi-am pierdut fiul acum un deceniu.	49.8	44.44	reformulare/lexical
+tatoeba-4980784-4980524	He solved the problem on his own.	A rezolvat singur problema.	El a rezolvat problema pe cont propriu.	49.62	125.0	reformulare/lexical
+tatoeba-5221707-1026027	Tom doesn't like pork.	Lui Tom nu-i place carnea de porc.	Lui Tom nu-i place carnea de porc.	100.0	0.0	reformulare/lexical
+tatoeba-10450605-243905	Justice will prevail in the end.	Justiția va triumfa în final.	Dreptatea va triumfa în cele din urmă.	44.52	80.0	reformulare/lexical
+tatoeba-1982071-258656	I have some pens.	Am câteva stilouri.	Am nişte stilouri.	50.74	33.33	reformulare/lexical
+tatoeba-9611640-7200108	Sami talks to everybody.	Sami vorbește cu toată lumea.	Sami vorbeşte cu toată lumea.	83.77	20.0	reformulare/lexical
+tatoeba-13929076-13929075	Children, I've boiled some soft-boiled eggs.	Copiilor, am fiert niște ouă moi.	Copii, am fiert nişte ouă fierte.	49.67	50.0	reformulare/lexical
+tatoeba-6981874-2548085	Tom opened the beer.	Tom a deschis berea.	Tom a deschis berea.	100.0	0.0	reformulare/lexical
+tatoeba-10452050-7404602	He says he's not guilty.	Spune că nu e vinovat.	Spune că nu e vinovat.	100.0	0.0	reformulare/lexical
+tatoeba-9636207-6648598	Tom said that he thought Mary was in danger.	Tom a spus că el crede că Mary este în pericol.	Tom a spus că a crezut că Mary era în pericol.	59.47	27.27	reformulare/lexical
+tatoeba-14081250-14081247	The practice was very exhausting. I could barely breath.	Antrenamentul a fost foarte epuizant. Abia puteam să respir.	Practica a fost foarte obositoare.	23.64	66.67	reformulare/lexical
+tatoeba-2709607-1839534	I'm not a monster.	Nu sunt un monstru.	Nu sunt un monstru.	100.0	0.0	reformulare/lexical
+tatoeba-10784729-52409	It was very dark in Susan's room.	Era foarte întuneric în camera lui Susan.	Era foarte întuneric în camera lui Susan.	100.0	0.0	reformulare/lexical
+tatoeba-12332991-10025314	I bought this bicycle four years ago.	Mi-am cumpărat această bicicletă acum patru ani.	Am cumpărat bicicleta asta acum patru ani.	61.99	42.86	reformulare/lexical
+tatoeba-8421610-2111640	Keep running.	Continuă să alergi.	Continuă să fugi.	58.78	33.33	reformulare/lexical
+tatoeba-7058837-313193	She cried.	Ea a plâns.	A plâns.	53.61	33.33	reformulare/lexical
+tatoeba-8190673-3732620	Tom was very kind.	Tom a fost foarte bun.	Tom a fost foarte amabil.	72.9	20.0	reformulare/lexical
+tatoeba-10450595-2543741	I went to the wrong address.	M-am dus la adresa greșită.	Am greşit adresa.	26.61	100.0	reformulare/lexical
+tatoeba-3418414-2833565	I'm Melanie.	Sunt Melanie.	Sunt Melanie.	100.0	0.0	reformulare/lexical
+tatoeba-4988691-4973583	The government is corrupt!	Guvernul e corupt!	Guvernul este corupt!	82.38	33.33	reformulare/lexical
+tatoeba-13704591-5386412	Tom has been behaving suspiciously.	Tom s-a comportat în mod suspect.	Tom s-a comportat suspicios.	58.11	50.0	reformulare/lexical
+tatoeba-446564-68948	Are you busy?	Ești ocupat?	Eşti ocupat?	76.96	50.0	reformulare/lexical
+tatoeba-13808633-13808630	A group of friends is coming to the party.	Un grup de prieteni vine la petrece.	Un grup de prieteni vine la petrecere.	96.08	14.29	reformulare/lexical
+tatoeba-9967749-5615963	It rained last night.	A plouat noaptea trecută.	A plouat noaptea trecută.	100.0	0.0	reformulare/lexical
+tatoeba-12199322-12199321	Who does this dress belong to?	Cui aparține această rochie?	Cui îi aparţine rochia asta?	34.48	100.0	reformulare/lexical
+tatoeba-6794393-1492715	It was mesmerizing.	A fost fascinant.	A fost fascinant.	100.0	0.0	reformulare/lexical
+tatoeba-13619583-869441	It should be no problem.	Nu ar trebui să fie nicio problemă.	Nu ar trebui să fie nici o problemă.	100.0	28.57	reformulare/lexical
+tatoeba-8585030-8477359	He's away now.	El e plecat acum.	E plecat acum.	77.24	25.0	reformulare/lexical
+tatoeba-10793468-10793465	The book is divided into four sections, each with a specific theme.	Cartea este împărțită în patru secțiuni, fiecare cu o temă specifică.	Cartea este împărţită în patru secţiuni, fiecare cu o temă specifică.	87.42	18.18	reformulare/lexical
+tatoeba-8881364-4819067	Will I get what I want?	Voi primi ceea ce vreau?	Voi primi ceea ce vreau?	100.0	0.0	reformulare/lexical
+tatoeba-6871442-2795463	I tend to procrastinate.	Am tendința de a amâna.	Am tendinţa să amân.	44.7	80.0	reformulare/lexical
+tatoeba-8772916-7112277	I was a huge nerd in high school.	Am fost un mare tocilar în liceu.	Am fost un mare tocilar în liceu.	100.0	0.0	reformulare/lexical
+tatoeba-8914736-7531106	I'm not happy about this situation.	Nu sunt mulțumită de această situație.	Nu-mi place situaţia asta.	19.91	100.0	reformulare/lexical
+tatoeba-11165100-9200085	It sometimes helps.	Asta ajută câteodată.	Uneori ajută.	21.39	100.0	reformulare/lexical
+tatoeba-13598934-12694680	I haven't got to do this any more.	Nu trebuie să mai fac acest lucru.	Nu mai trebuie să fac asta.	41.09	42.86	reformulare/lexical
+tatoeba-12384857-7957667	Could you speak a bit more slowly?	Ați putea să vorbiți mai încet?	Ai putea vorbi un pic mai încet?	53.16	66.67	reformulare/lexical
+tatoeba-10818057-10818055	I don't understand how they can afford to spend so much money on clothes.	Nu înțeleg cum își permit să cheltuiască atâția bani pe haine.	Nu înţeleg cum îşi permit să cheltuiască atâţia bani pe haine.	78.76	27.27	reformulare/lexical
+tatoeba-10179279-6708063	Sami found Layla's shotgun.	Sami a găsit pușca lui Layla.	Sami a găsit puşca Laylei.	55.61	50.0	reformulare/lexical
+tatoeba-4901228-2970748	The employees want to form a union.	Angajații doresc să formeze o uniune.	Angajaţii vor să formeze un sindicat.	41.2	66.67	reformulare/lexical
+tatoeba-10787186-8671762	I am trying really hard to learn English.	Fac eforturi mari pentru a învăța engleza.	Încerc din greu să învăţ engleza.	26.37	85.71	reformulare/lexical
+tatoeba-8961667-8955517	Tom wasn't John's roommate.	Tom nu era colegul de cameră al lui John.	Tom nu era colegul de cameră al lui John.	100.0	0.0	reformulare/lexical
+tatoeba-10516197-10501921	I also teach Brazilian Portuguese classes.	De asemenea, predau și cursuri de portugheză braziliană.	Predau şi cursuri de portugheză braziliană.	69.78	37.5	reformulare/lexical
+tatoeba-4948902-2707469	I'm wearing sunglasses.	Port ochelari de soare.	Port ochelari de soare.	100.0	0.0	reformulare/lexical
+tatoeba-6732287-6003816	Tom noticed scratches on Mary's hands.	Tom a observat zgârâieturi pe mâinile lui Mary.	Tom a observat zgârieturi pe mâinile lui Mary.	90.92	12.5	reformulare/lexical
+tatoeba-10792375-10792374	This was routine.	Era ceva obișnuit.	Acest lucru a fost de rutină.	10.47	200.0	adăugire
+tatoeba-5217217-1024516	Tom lost his way in the woods.	Tom și-a pierdut drumul în pădure.	Tom şi-a pierdut calea în pădure.	56.74	33.33	reformulare/lexical
+tatoeba-2568484-1885	I live near the sea, so I often get to go to the beach.	Locuiesc aproape de mare, așa că am de multe ori ocazia să merg la plajă.	Locuiesc lângă mare, aşa că adesea merg pe plajă.	33.4	66.67	reformulare/lexical
+tatoeba-6561552-22132	Everybody laughed.	Toți au râs.	Toată lumea a râs.	24.58	100.0	reformulare/lexical
+tatoeba-11512521-8478728	He's very wise.	E foarte înțelept.	E foarte înţelept.	72.0	33.33	reformulare/lexical
+tatoeba-10793034-1897705	It looks like Tom got what he wanted.	Se pare că Tom a obținut ceea ce și-a dorit.	Se pare că Tom a primit ce a vrut.	39.91	40.0	reformulare/lexical
+tatoeba-1346229-288576	He has no fewer than five hundred books.	El deține nu mai puțin de 500 de cărți.	Nu are mai puţin de 500 de cărţi.	45.83	55.56	reformulare/lexical
+tatoeba-11645652-2764362	I'm sorry, I didn't understand what they said.	Îmi pare rău, eu nu am înțeles ce au spus.	Îmi pare rău, nu am înţeles ce au spus.	74.02	20.0	reformulare/lexical
+tatoeba-7634723-3729915	Tom sighed deeply.	Tom oftă adânc.	Tom a suspinat profund.	16.65	100.0	reformulare/lexical
+tatoeba-11876658-3489056	Tom is lying on his bed, reading.	Tom stă întins pe pat și citește.	Tom zace pe pat, citind.	23.03	71.43	reformulare/lexical
+tatoeba-6582929-4572515	Mary couldn't do it, but Tom could.	Mary nu putea să o facă, dar Tom putea.	Mary nu a putut face acest lucru, dar Tom ar putea.	45.1	66.67	reformulare/lexical
+tatoeba-1136839-515085	What is love?	Ce e dragostea?	Ce este dragostea?	82.55	33.33	reformulare/lexical
+tatoeba-411875-411876	As soon as I get up, I fix the coffee.	Imediat ce mă scol, pregătesc cafeaua.	Imediat ce mă trezesc, repar cafeaua.	52.42	33.33	reformulare/lexical
+tatoeba-6824599-2236258	Tom fell backwards.	Tom a căzut pe spate.	Tom a căzut pe spate.	100.0	0.0	reformulare/lexical
+tatoeba-12617038-8576534	Two and four are even numbers.	Doi și patru sunt numere pare.	Doi şi patru sunt numere egale.	65.99	33.33	reformulare/lexical
+tatoeba-7995846-4011652	You do know the difference, don't you?	Știi care este diferența, nu-i așa?	Ştii diferenţa, nu-i aşa?	39.42	83.33	reformulare/lexical
+tatoeba-10787605-10775875	I promise to always tell the truth.	Promit să spun mereu adevărul.	Promit să spun mereu adevărul.	100.0	0.0	reformulare/lexical
+tatoeba-9408704-4774182	The boy who came yesterday was my younger brother.	Băiatul care a venit ieri era fratele meu mai mic.	Băiatul care a venit ieri era fratele meu mai mic.	100.0	0.0	reformulare/lexical
+tatoeba-5820512-1797171	It's a tremendous deal.	Asta este o afacere extraordinară.	E o afacere extraordinară.	74.61	40.0	reformulare/lexical
+tatoeba-8970819-8970299	Tom has decided to learn French.	Tom a decis să învețe limba franceză.	Tom a decis să înveţe franceza.	62.95	42.86	reformulare/lexical
+tatoeba-6732314-6349067	It looks like Tom is hungry.	Se pare că lui Tom îi este foame.	Se pare că lui Tom îi este foame.	100.0	0.0	reformulare/lexical
+tatoeba-6561431-21678	Do you remember?	Îți amintești?	Îţi aminteşti?	50.69	100.0	reformulare/lexical
+tatoeba-13911468-13911467	I'm asking you to help me with this exam.	Îți cer să mă ajuți cu acest examen.	Îţi cer să mă ajuţi cu acest examen.	79.31	25.0	reformulare/lexical
+tatoeba-584460-277752	I am not a morning person.	Nu sunt o persoană matinală.	Nu sunt o persoană matinală.	100.0	0.0	reformulare/lexical
+tatoeba-10790078-6262636	I want to build my own house.	Îmi doresc să-mi construiesc propria casă.	Vreau să-mi construiesc propria casă.	77.0	33.33	reformulare/lexical
+tatoeba-6709770-1071991	Don't make abrupt moves.	Nu faceți mișcări bruște.	Nu face mişcări bruşte.	47.74	75.0	reformulare/lexical
+tatoeba-11480561-8342618	Tom is going to write a letter.	Tom va scrie o scrisoare.	Tom va scrie o scrisoare.	100.0	0.0	reformulare/lexical
+tatoeba-699629-698945	You can't breathe here.	Nu se poate respira aici.	Nu poţi respira aici.	57.63	40.0	reformulare/lexical
+tatoeba-1138181-56034	Do you have anything to say in connection with this?	Ai ceva de spus în legătură cu asta?	Ai ceva de spus în legătură cu asta?	100.0	0.0	reformulare/lexical
+tatoeba-4823932-4823928	Today I'm staying at home.	Astăzi rămân acasă.	Azi stau acasă.	31.7	66.67	reformulare/lexical
+tatoeba-11469059-1140850	Tom wishes he could fly.	Lui Tom i-ar plăcea să poată să zboară.	Tom îşi doreşte să poată zbura.	26.02	62.5	reformulare/lexical
+tatoeba-4991453-2163146	That country has a trade surplus. It exports more than it imports.	Acea țară are un excedent comercial. Exportă mai mult decât importă.	Această ţară are un surplus comercial, exportă mai mult decât importă.	67.05	36.36	reformulare/lexical
+tatoeba-11164246-2111812	How touching!	Ce înduioșător!	Ce emoţionant!	12.27	50.0	reformulare/lexical
+tatoeba-11966905-2888086	You need to grow up.	Trebuie să te maturizezi.	Trebuie să te maturizezi.	100.0	0.0	reformulare/lexical
+tatoeba-13957311-13957309	We can't afford to travel to South Korea.	Nu ne putem permite să călătorim în Coreea de Sud.	Nu ne putem permite să călătorim în Coreea de Sud.	100.0	0.0	reformulare/lexical
+tatoeba-1064318-1030058	Mary is Tom's younger sister.	Mary este sora mai mică a lui Tom.	Mary e sora mai mică a lui Tom.	85.37	12.5	reformulare/lexical
+tatoeba-8829094-3349578	We don't repair PCs here.	Nu reparăm calculatoare aici.	Noi nu repara PC-uri aici.	28.75	75.0	reformulare/lexical
+tatoeba-9408712-7152548	Tom tells me that you've been to Australia.	Tom mi-a spus că ai fost în Australia.	Tom mi-a spus că ai fost în Australia.	100.0	0.0	reformulare/lexical
+tatoeba-10784617-10784615	The child's clothes were in tatters.	Hainele copilului erau în zdrențe.	Hainele copilului erau în zdrențe.	100.0	0.0	reformulare/lexical
+tatoeba-8971139-8969797	Tom isn't a beekeeper.	Tom nu este apicultor.	Tom nu e apicultor.	73.11	25.0	reformulare/lexical
+tatoeba-1288391-44615	The meat tastes bad.	Carnea are un gust rău.	Carnea are un gust rău.	100.0	0.0	reformulare/lexical
+tatoeba-5189599-805467	The treaty was signed.	Tratatul a fost semnat.	Tratatul a fost semnat.	100.0	0.0	reformulare/lexical
+tatoeba-6825088-6098990	I despise linguistic homogeneity.	Disprețuiesc omogenitatea lingvistică.	Dispreţuiesc omogenitatea lingvistică.	89.26	33.33	reformulare/lexical
+tatoeba-7012332-6060876	The hen ate an earthworm.	Găina a mâncat o râmă.	Găina a mâncat o râmă.	100.0	0.0	reformulare/lexical
+tatoeba-13866375-13866353	Italian pasta with fresh tomatoes is the best.	Pastele italiene în sos de tomate sunt cele mai bune.	Pastele italiene cu roşii proaspete sunt cele mai bune.	68.54	40.0	reformulare/lexical
+tatoeba-11593614-11593588	If you saw a celebrity, what would you ask them?	Dacă ai vedea o celebritate, ce i-ai întreba?	Dacă ai vedea o celebritate, ce i-ai întreba?	100.0	0.0	reformulare/lexical
+tatoeba-9638404-5937153	I'm willing to do whatever it takes.	Sunt dispus să fac orice este nevoie.	Sunt dispus să fac tot ce este nevoie.	80.81	28.57	reformulare/lexical
+tatoeba-12360512-12360510	Your book is interesting.	Cartea ta este interesantă.	Cartea ta e interesantă.	79.83	25.0	reformulare/lexical
+tatoeba-7578109-4014570	This isn't a joking matter.	Cu asta nu este de glumă.	Asta nu e o glumă.	41.2	50.0	reformulare/lexical
+tatoeba-8783797-5990305	Tom is writing a book about his father.	Tom scrie o carte despre tatăl său.	Tom scrie o carte despre tatăl său.	100.0	0.0	reformulare/lexical
+tatoeba-6578259-3287320	Maybe we should do something about that.	Poate ar trebui să facem ceva în legătură cu asta.	Poate ar trebui să facem ceva în legătură cu asta.	100.0	0.0	reformulare/lexical
+tatoeba-8618163-3818324	I haven't seen that movie yet.	Încă nu am văzut acel film.	Nu am văzut filmul ăla încă.	42.15	66.67	reformulare/lexical
+tatoeba-1136678-240130	I'll come to pick it up later.	Voi veni să-l iau mai târziu.	Voi veni să-l iau mai târziu.	100.0	0.0	reformulare/lexical
+tatoeba-13731493-13731491	My parents are nice and very generous.	Părinții mei sunt drăguți și foarte generoși.	Părinţii mei sunt drăguţi şi foarte generoşi.	68.33	57.14	reformulare/lexical
+tatoeba-13621336-13607602	Many Toki Pona words have quite large semantic spaces.	În Toki Pona, multe cuvinte au un spectru larg de sensuri.	Multe cuvinte Toki Pona au spaţii semantice destul de mari.	41.04	63.64	reformulare/lexical
+tatoeba-13616862-1886566	Who took the money?	Cine a luat banii?	Cine a luat banii?	100.0	0.0	reformulare/lexical
+tatoeba-9332466-9332457	Face forward.	Fața înainte.	Faţa în faţă.	16.22	150.0	reformulare/lexical
+tatoeba-13658450-13658449	She is eating two red apples.	Ea mănâncă două mere roșii.	Mănâncă două mere roşii.	71.49	40.0	reformulare/lexical
+tatoeba-4988690-4973602	I must hide.	Trebuie să mă ascund.	Trebuie să mă ascund.	100.0	0.0	reformulare/lexical
+tatoeba-5041283-72522	May comes after April.	Mai vine după aprilie.	May vine după aprilie.	84.3	25.0	reformulare/lexical
+tatoeba-13596819-5171277	I wish I could help you more.	Aș vrea să te pot ajuta mai mult.	Aş vrea să te pot ajuta mai mult.	92.09	12.5	reformulare/lexical
+tatoeba-8426101-2264715	Avoid bad company.	Evită anturajul rău.	Evită compania rea.	20.95	66.67	reformulare/lexical
+tatoeba-1137616-388659	She was about to go out.	Era pe cale să iasă afară.	Era pe cale să iasă în oraş.	68.92	33.33	reformulare/lexical
+tatoeba-4963773-247922	We have corresponded with each other.	Noi am corespondat unul cu altul.	Am corespondat unul cu celălalt.	65.46	33.33	reformulare/lexical
+tatoeba-14056476-14056474	Look, he's written me a love poem on a notepad!	Uită-te, el mi-a scris o poezie de dragoste pe o notiță!	Uite, mi-a scris o poezie de dragoste pe un carneţel!	65.02	36.36	reformulare/lexical
+tatoeba-13626383-9944330	Why did you go to sleep so early last night?	De ce v-ați dus la culcare atât de devreme noaptea trecută?	De ce te-ai culcat aşa devreme aseară?	27.79	72.73	reformulare/lexical
+tatoeba-8647855-325235	I want a boiled egg.	Vreau un ou fiert.	Vreau un ou fiert.	100.0	0.0	reformulare/lexical
+tatoeba-13978355-1741869	Don't let him sleep.	Nu-l lăsa să doarmă.	Nu-l lăsa să doarmă.	100.0	0.0	reformulare/lexical
+tatoeba-13306906-13306892	Health warnings remain in Southern Europe as a heatwave sets in.	Avertizările de sănătate rămân valabile în sudul Europei, în timp ce se instalează un val de căldură.	Atenţionările privind sănătatea rămân în sudul Europei pe măsură ce se instalează un val de căldură.	61.34	41.18	reformulare/lexical
+tatoeba-6909001-2805739	We sometimes go fishing.	Câteodată mergem la pescuit.	Uneori mergem la pescuit.	63.49	25.0	reformulare/lexical
+tatoeba-9140329-8179476	I don't like the way it's worded.	Nu-mi place modul în care este exprimat.	Nu-mi place modul în care este formulat.	75.33	14.29	reformulare/lexical
+tatoeba-1555797-1386823	There's too much sex and violence in today's movies.	Este prea mult sex și violență în filmele de azi.	E prea mult sex şi violenţă în filmele de azi.	71.75	30.0	reformulare/lexical
+tatoeba-13859355-13859338	I want to see, whether there are still carrots at the weekly market.	Vreau să văd dacă mai sunt morcovi la piață.	Vreau să văd dacă mai sunt morcovi la piaţa săptămânală.	86.72	22.22	reformulare/lexical
+tatoeba-10452108-9314875	Hand me the soap.	Dă-mi săpunul.	Dă-mi săpunul.	100.0	0.0	reformulare/lexical
+tatoeba-4981655-2247488	I was kidnapped.	Am fost răpit.	Am fost răpită.	88.59	33.33	reformulare/lexical
+tatoeba-8565850-277846	The tide is coming in.	Mareea vine.	Se apropie mareea.	27.97	150.0	reformulare/lexical
+tatoeba-10995924-9261071	Tom found the door ajar.	Tom a găsit ușa întredeschisă.	Tom a găsit uşa întredeschisă.	84.49	20.0	reformulare/lexical

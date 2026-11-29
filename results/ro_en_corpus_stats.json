@@ -1,0 +1,9 @@
+{
+  "direction": "ro-en",
+  "splits": {
+    "train": 4000,
+    "val": 500,
+    "test": 500
+  },
+  "note": "Aceleași perechi Tatoeba, inversate: sursă RO, referință EN."
+}

@@ -1,0 +1,41 @@
+{
+  "model": "Helsinki-NLP/opus-mt-ROMANCE-en",
+  "direction": "ro-en",
+  "test_segments": 500,
+  "bleu": 60.29,
+  "chrf": 73.07,
+  "ter": 28.15,
+  "seconds": 74.1,
+  "decode": {
+    "batch_size": 16,
+    "num_beams": 4,
+    "max_length": 128
+  },
+  "examples": [
+    {
+      "ro": "Nu putem avea încredere în ceea ce spune ea.",
+      "reference_en": "We can't trust what she says.",
+      "hypothesis_en": "We can't trust what she says."
+    },
+    {
+      "ro": "Chiar vreau să mănânc mâncare chinezească în seara aceasta.",
+      "reference_en": "I really want to eat Chinese food tonight.",
+      "hypothesis_en": "I really want to eat Chinese food tonight."
+    },
+    {
+      "ro": "Nu puteam suporta căldura.",
+      "reference_en": "I couldn't stand the heat.",
+      "hypothesis_en": "I couldn't stand the heat."
+    },
+    {
+      "ro": "Iubirea este minunată!",
+      "reference_en": "Love is wonderful!",
+      "hypothesis_en": "Love is wonderful!"
+    },
+    {
+      "ro": "Acesta nu este insipid.",
+      "reference_en": "This isn't tasteless.",
+      "hypothesis_en": "It's not insipid."
+    }
+  ]
+}

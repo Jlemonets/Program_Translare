@@ -1,0 +1,62 @@
+{
+  "model": "SentencePiece BPE",
+  "vocab_size": 8000,
+  "trained_on": "D:\\Desktop\\Practica\\Saptamana1-3\\data\\processed\\train.tsv",
+  "lines": 8000,
+  "samples": [
+    {
+      "text": "Drepturile omului sunt universale.",
+      "pieces": [
+        "▁D",
+        "re",
+        "pt",
+        "urile",
+        "▁om",
+        "ului",
+        "▁sunt",
+        "▁univers",
+        "ale",
+        "."
+      ],
+      "ids": [
+        89,
+        6,
+        314,
+        709,
+        1297,
+        460,
+        248,
+        2994,
+        2389,
+        7919
+      ]
+    },
+    {
+      "text": "The right to education is fundamental.",
+      "pieces": [
+        "▁The",
+        "▁right",
+        "▁to",
+        "▁education",
+        "▁is",
+        "▁f",
+        "und",
+        "ament",
+        "al",
+        "."
+      ],
+      "ids": [
+        79,
+        1017,
+        38,
+        5389,
+        65,
+        18,
+        1131,
+        1254,
+        56,
+        7919
+      ]
+    }
+  ]
+}
