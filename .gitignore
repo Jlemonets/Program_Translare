@@ -36,3 +36,8 @@ Thumbs.db
 
 # Referință online completă (nu se publică)
 story/comparison_stave1.tsv
+
+# The Happy Prince — referință online protejată
+story/happy_prince/fairytalez_ro.html
+story/happy_prince/happy_prince_comparison.tsv
+story/happy_prince/happy_prince_ro_reference.txt

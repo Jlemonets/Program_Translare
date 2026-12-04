@@ -1,0 +1,32 @@
+{
+  "work": "The Happy Prince",
+  "author": "Oscar Wilde",
+  "reference": "Fairytalez Romanian translation + English original (CELT)",
+  "directions": {
+    "en-ro": {
+      "model": "Helsinki-NLP/opus-mt-en-ro",
+      "paragraphs": 83,
+      "segments": 167,
+      "seconds": 80.2,
+      "groups": 81,
+      "bleu": 26.82,
+      "chrf": 52.72,
+      "ter": 60.85
+    },
+    "ro-en": {
+      "model": "Helsinki-NLP/opus-mt-ROMANCE-en",
+      "paragraphs": 85,
+      "segments": 157,
+      "seconds": 90.6,
+      "groups": 81,
+      "bleu": 35.2,
+      "chrf": 59.02,
+      "ter": 45.82
+    }
+  },
+  "decode": {
+    "batch_size": 16,
+    "num_beams": 2,
+    "max_length": 160
+  }
+}
